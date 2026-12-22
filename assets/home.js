@@ -13,6 +13,15 @@ const EXAM_NOTE = {
 };
 const TAB_KEY = 'ceed_exam_tab';
 let PAPERS = null;
+let STATIC = []; // papers that can be practised without the database (data/manifest.json)
+const loadStatic = async () => {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 10000);
+  try {
+    const res = await fetch('data/manifest.json', { cache: 'no-cache', signal: ctl.signal });
+    return res.ok ? (await res.json()).papers : [];
+  } catch (_) { return []; } finally { clearTimeout(timer); }
+};
 let MINE = [];
 let current = examFromHash() || readTab();
 
@@ -61,6 +70,7 @@ window.addEventListener('hashchange', () => {
 
 (async function init() {
   let papers;
+  const staticReady = loadStatic();
   const slow = setTimeout(() => setStatus('wait', 'Connecting to the test server… please wait.'), 2500);
   try {
     papers = await rpc('ceed_papers');
@@ -69,7 +79,10 @@ window.addEventListener('hashchange', () => {
     setStatus('bad', `Couldn't reach the test server. ${e.status === 0 ? 'Check your internet and refresh the page.' : e.message}`);
     $('#paper-list').innerHTML = '';
     $('#paper-list').append(el('div', { class: 'card note-card' }, el('b', {}, 'The papers could not be loaded. '), e.message, ' ',
-      el('a', { href: '', onclick: () => location.reload() }, 'Try again')));
+      el('button', { class: 'btn btn-outline btn-sm', type: 'button', onclick: () => location.reload() }, 'Try again')));
+    // The practice pages do not need the database, so keep offering them.
+    STATIC = (await staticReady).filter((p) => p.mode !== 'mock');
+    STATIC.forEach((p) => $('#paper-list').append(el('article', { class: 'card paper' }, el('h3', {}, p.title), el('div', { class: 'acts' }, ...practiceLinks(p)))));
     $('#my-list').innerHTML = '';
     return;
   }
@@ -91,6 +104,7 @@ window.addEventListener('hashchange', () => {
       MINE = [];
     }
   }
+  STATIC = await staticReady;
   PAPERS = papers;
   renderPapers();
   renderMine(MINE, papers);
@@ -139,10 +153,19 @@ function renderPapers() {
   box.classList.toggle('many', g.papers.length > 1);
   if (all.length > 1 && EXAM_NOTE[g.exam]) box.append(el('p', { class: 'exam-note' }, EXAM_NOTE[g.exam]));
   for (const p of g.papers) box.append(paperCard(p));
+  for (const p of STATIC) { // papers that only exist as a PDF so far
+    if (p.mode === 'pdf' && p.exam === g.exam) box.append(el('article', { class: 'card paper' }, el('h3', {}, p.title), el('p', { class: 'desc' }, 'Available as a PDF.'), el('div', { class: 'acts' }, ...practiceLinks(p))));
+  }
   if (PAPERS.length === 1) {
     box.append(el('aside', { class: 'card soon' }, el('h3', {}, 'More years coming'),
       el('p', {}, 'Further previous-year papers are being added. They will appear here as soon as they are ready.')));
   }
+}
+
+function practiceLinks(p) {
+  const url = `practice.html?paper=${encodeURIComponent(p.id)}`;
+  if (p.mode === 'pdf') return [el('a', { class: 'btn btn-outline', href: url }, 'Open PDF')];
+  return [el('a', { class: 'btn btn-outline', href: url }, 'Practise without login'), el('a', { class: 'btn btn-outline', href: `${url}&view=key` }, 'Answer key')];
 }
 
 function paperCard(p) {
@@ -161,6 +184,8 @@ function paperCard(p) {
     acts.append(el('a', { class: 'btn btn-outline', href: `result.html#t=${done[0].token}` }, 'Last result'),
       el('span', { class: 'last' }, `${num(done[0].score)} / ${num(done[0].max_score)} · ${fmtDate(done[0].submitted_at, false)}`));
   }
+  const practice = STATIC.find((x) => x.mode === 'digital' && x.mock_id === p.id);
+  if (practice) acts.append(...practiceLinks(practice));
   return el('article', { class: 'card paper' },
     el('div', { class: 'top' },
       el('div', {}, el('h3', {}, p.title), p.description ? el('p', { class: 'desc' }, p.description) : null),

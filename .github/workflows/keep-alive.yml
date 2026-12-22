@@ -1,0 +1,21 @@
+# Supabase pauses free projects after 7 days without requests. This asks for the paper list once a day.
+# It uses the public key from assets/config.js. If you change the project, change both places.
+name: Keep the test server awake
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask for the list of papers
+        run: |
+          curl --fail --silent --show-error --max-time 30 --retry 3 \
+            -X POST "https://nyxjaxlvrvyybgbeohbc.supabase.co/rest/v1/rpc/ceed_papers" \
+            -H "apikey: sb_publishable_ad3077JOMhTmqMHzJA1_Lg_fL-QDcp_" \
+            -H "Content-Type: application/json" -d '{}' > /dev/null

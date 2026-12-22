@@ -1,0 +1,1183 @@
+{
+ "exam": "UCEED",
+ "year": 2020,
+ "title": "UCEED 2020 (Part A)",
+ "duration_min": 150,
+ "total_marks": 240,
+ "scheme_source": "Official UCEED 2020 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section 1: Numerical Answer Type (NAT)",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section 2: Multiple Select Questions (MSQ)",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section 3: Multiple Choice Questions (MCQ)",
+   "type": "MCQ"
+  },
+  {
+   "id": "s4",
+   "name": "Part B: Drawing (not auto-scored)",
+   "type": "SUBJECTIVE"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The figure shows illustrations of six metal rods which have internal or external screw thread patterns at their ends. The shaded portion in the figure shows the cross section view. What is the maximum length possible by connecting the rods? Threads cannot be connected partially.",
+   "image": "questions/uceed2020/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The attached image shows a corridor floor that is covered with square tiles of the same size. How many tiles are covered by the green patch?",
+   "image": "questions/uceed2020/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Figure to the left shows an unfolded pattern of a die. If four such identical dice are stacked one on top of another, as shown on the right, what is the sum of the numbers appearing on the faces which are parallel to the ground?",
+   "image": "questions/uceed2020/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Twenty points are arranged on a plane as shown in the figure below. What is the highest number of squares that can be drawn using any four points as corners?",
+   "image": "questions/uceed2020/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Area of black surface in the following image is ________ cm2. Note: 1. All curves have same radii. 2. Use the value of pi as 22/7",
+   "image": "questions/uceed2020/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The image is a ceramic tile of dimension 20 cm x 20 cm. How many distinct patterns can you create by using two such ceramic tiles in a rectangular patch of 40 cm x 20 cm on the wall? 40 20",
+   "image": "questions/uceed2020/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A cube is created by stacking 27 smaller cubes as shown in the figure. A plane, going through vertices A, B and C, cuts the cube as shown in the figure. How many smaller cubes will get cut?",
+   "image": "questions/uceed2020/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "At most how many triangles can appear by adding two straight lines to the figure?",
+   "image": "questions/uceed2020/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many distinct motifs appear in the figure on the right? Flips and rotations are to be counted separately, for example the motifs P and Q are distinct.",
+   "image": "questions/uceed2020/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A family of four—grandfather, father, son and daughter—are caught in a heavy rain and are stranded at a bus stop close to their home. However they have only one umbrella with them. The umbrella can take a maximum of two people without either of them getting wet. The four members of the family take different times to walk from bus stop to home. The grandfather is slowest of all, taking 10 minutes, followed by the father who takes 5 minutes. The son takes 2 minutes, while the daughter takes only a minute. What is the minimum total time (in minutes) for all four members of the family to reach home without any of them getting wet?",
+   "image": "questions/uceed2020/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Six cards are laid out on a table as shown in the figure below. Each of the cards has a number on one side and a letter on the other side. What is the minimum number of cards you need to flip and see to make sure the rule, “cards that have a vowel on one side always have an even number on the other side” is TRUE?",
+   "image": "questions/uceed2020/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "X1 is a 3D form generated from the shape X, using certain 3D operations. It has 14 surfaces in total. If the same operations are carried out on shape Y, how many surfaces would the resulting 3D form have?",
+   "image": "questions/uceed2020/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "In 2018, a person spent half the time working, a third in sleeping and one-eighth in cooking. He spent the rest of the time exercising. How many total hours did he spend exercising?",
+   "image": "questions/uceed2020/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "If the given shape in the figure is used to tile the grid on the right without any overlaps, what is the minimum number of units that will be left uncovered? Flips and rotations are allowed.",
+   "image": "questions/uceed2020/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A rectangular wooden plank has another smaller rectangular hole cut into it as shown in the figure given below. What is the minimum number of cutting planes that can divide the wooden plank into four parts of equal volume?",
+   "image": "questions/uceed2020/q15.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Count the number of differences between the two images shown below.",
+   "image": "questions/uceed2020/q16.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s1",
+   "type": "NAT",
+   "text": "An intersection is where two or more lines and/or curves meet or cross. How many intersections are there in the figure?",
+   "image": "questions/uceed2020/q17.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s1",
+   "type": "NAT",
+   "text": "There are different types of pineapples in the given figure. How many pineapples appear only once?",
+   "image": "questions/uceed2020/q18.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Two transparent discs with markings on them are shown. Which of the options can be created by overlapping and/or rotating them?",
+   "image": "questions/uceed2020/q19.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Read the paragraph given below and answer the question that follows: … Turkle describes the computer as an evocative object, one that raises new questions regarding our common sense of the distinction between artefacts and intelligent others. Her studies include an examination of the impact of computer-based artefacts on children’s conceptions of the difference between categories such as “alive” versus “not alive” and “machine” versus “person.” In dealing with the questions that computer-based objects evoke, children make clear that the differentiation of physical from psychological entities, which as adults we largely take for granted, is the end product of a process of establishing the relationship between the observable behaviour of a thing and its underlying nature. Children have a tendency, for example, to attribute life to physical objects on the basis of behaviours such as autonomous motion or reactivity, though they reserve humanity for entities evidencing such things as emotion, speech, and apparent thought or purposefulness. Turkle’s observation with respect to computational artefacts is that children ascribe to them an “almost aliveness” and a psychology, while maintaining their distinctness from human beings: a view that, as Turkle points out, is remarkable among other things for its correspondence to the views held by those who are the artefacts’ designers. Which of the following statements is/are TRUE of the paragraph above? A. Turkle argues that children get confused when encountering computational artefacts and mistake them as human-like B. Turkle argues that children are able to differentiate between physical and psychological entities by establishing relationship between how a thing behaves and its nature C. Turkle concludes that children and adults react and categorise computer-based artefacts in a similar manner D. Turkle finally concludes that children have a hard time understanding computer artefacts whereas adults can understand these artefacts far more easily.",
+   "image": "questions/uceed2020/q20.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is a T-shaped image on a transparent sheet of paper. Which of the options IS/ARE made by overlapping and/or rotating multiple copies of the transparent sheet?",
+   "image": "questions/uceed2020/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Five friends Puru, Qadir, Roy, Sham and Tom live on five vertices of a regular pentagonal ground in a clockwise order. One day while Puru was walking to meet Roy, met Qadir who was on the way to meet Tom. Qadir changed his mind and decided to go with Puru to meet Roy. After meeting Roy all three went to Tom’s house for a cup of tea. If all of them took shortest routes cutting through the ground, which of the following statements is/are TRUE? A. Till Tom’s place, Qadir walked more distance than Puru B. Till Tom’s place, Puru walked more distance than Qadir C. Till Tom’s place, Qadir walked double the distance than Roy D. While returning to their respective homes from Tom’s place, Puru has to travel the least.",
+   "image": "questions/uceed2020/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A sphere, a cylinder and a cone, with equal heights are resting on a surface along a straight line. If the source of light is fixed and the light rays are parallel, which of the options show(s) the shadows correctly?",
+   "image": "questions/uceed2020/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following statements would you consider to be TRUE about the hour and minute hands of analogue clocks? A. The hour hand and the minute hand would make 90 degrees angle with each other 24 times in a day B. The hour hand and minute hand will overlap less than 24 times in a day C. The hour hand and minute hand will overlap exactly on the hour number marker only once every half a day D. The hour hand and minute hand will make acute angle to each other for almost as long as it will make obtuse angle to each other during the entire day",
+   "image": "questions/uceed2020/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Two friendly bugs were on their usual walk in the north-east direction. When the sun was in the east, they had an argument and one of them turned 45 degrees anticlockwise and walked away. Which of the images below correctly represent(s) their shadow now, when viewed by a person from top?",
+   "image": "questions/uceed2020/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A pencil with pentagonal cross-section was sharpened using a pencil sharpener. Which of the options correctly represent(s) side view of the pencil?",
+   "image": "questions/uceed2020/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A paper strip with a different colour on each side is joined as shown in the figure. If this strip is cut along the dashed line, which of the options correctly represent(s) the result(s)?",
+   "image": "questions/uceed2020/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Sundays are longer than Mondays. Mondays are shorter than Fridays. Wednesdays are shorter than Saturdays, which are in turn shorter than Sundays. Thursdays are shorter than Saturdays. Tuesdays are longer than Saturdays. Wednesdays and Thursdays are both longer than Fridays. If all of these are true, which of the options is/are also TRUE? A. Wednesdays could be as long as Thursdays. B. Tuesdays could be the longest days of the week. C. Mondays are the shortest days of the week. D. Fridays could be as long as Sundays.",
+   "image": "questions/uceed2020/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options CANNOT be folded along the dotted lines into a package as shown in the image? For simplicity sake, cut lines have not been shown in the given schematic. The cross section of the package is an equilateral triangle.",
+   "image": "questions/uceed2020/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Each of the options shows a pair of two different pieces. Which of the options CAN NOT be cut out of the given figure?",
+   "image": "questions/uceed2020/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is an image that represents how cups should stack on top of each other in a stable manner. Among the given different types of cups, which of the cups CANNOT stack on itself in a stable manner?",
+   "image": "questions/uceed2020/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In the image shown, objects have been duplicated and rotated. Which object(s) is/are NOT arranged around a perfect circle?",
+   "image": "questions/uceed2020/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Figures 2 and 3 can be derived from figure 1 by overlapping some of the given options one at a time. If flipping and rotations are allowed, which option(s) will allow you to derive figure 2 and 3?",
+   "image": "questions/uceed2020/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "P, Q, R, S, T, U and V are bees living in separate cells of a 2D hive made of hexagonal cells. T and V are neighbours of P. R and S are neighbours of U. V does not share a wall with T, U or R. Q, being the queen, shares a wall with everyone. Which of the options must be TRUE? A. S and V are neighbours B. R and T are neighbours C. P and U share a wall D. S and T are not neighbours",
+   "image": "questions/uceed2020/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The figures show four different schematics of two flexible strings. If all the ends are pulled tight, which of the options will form a knot?",
+   "image": "questions/uceed2020/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Seven identical playing dice are unfolded in an identical manner. Six of the unfolded dice are laid out on a flat surface and are arranged to touch each other without overlapping. The figure shows a portion of the arrangement. Which face(s) from the seventh unfolded dice CAN NOT replace X if overlap must be avoided?",
+   "image": "questions/uceed2020/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2020/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A paper strip is rolled and then cut with two planes at 45 degree as shown below. The middle part of the cut paper is unrolled. Which of the options represents this part?",
+   "image": "questions/uceed2020/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The phrase shown below uses a particular font. Which of the options belongs to the same font?",
+   "image": "questions/uceed2020/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Aastha is sailing a paper boat in still water. Which of the given options represents the reflection correctly?",
+   "image": "questions/uceed2020/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An illustration of a walking ant and a pair of glasses lying on the table surface is shown. Which is the correct illustration from the ant’s current point of view?",
+   "image": "questions/uceed2020/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If drassoglitive means woodboard frassopoolts means bodystudy glitivedrassy means foodwood dressowoolts means digitalscreen Then which word would mean screensize A. dressoissics B. dressodrasso C. issicsdresso D. drassodresso",
+   "image": "questions/uceed2020/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A rolled yellow paper cylinder is rotating clockwise direction at a constant rate of 1 revolution / 60 seconds. A pencil is touching the paper cylinder and is moving from T1 to T2 in 10 seconds and stops for 10 seconds. Then it moves to T3 in next 40 seconds (total time=60 seconds) as shown in figure 2. What would be the graph on paper when it is unrolled?",
+   "image": "questions/uceed2020/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An opaque circular disc is parallel to the table top. A beam of sunlight casts its shadow on the table top as shown in the figure. Which of the options represents the shape of the shadow as seen in the top view of the table?",
+   "image": "questions/uceed2020/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "In a given version of chess, no piece can capture another piece. Instead, each piece is on a mission. In the scenario shown in the figure on the left, the knight is on a mission to the diagonally opposite square marked by X. Assuming that no other piece moves, what is the minimum number of moves it will take the knight to reach there? (Note: In chess, the knight moves as shown in the figure on the right. The knight cannot land on any square that has a pawn, but can jump over it.) A. 5 B. 6 C. 7 D. 8",
+   "image": "questions/uceed2020/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Three options are made out of the same set of pieces WITHOUT flipping. Which of the options is NOT possible?",
+   "image": "questions/uceed2020/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A 10 cm tall card with some cut-outs is placed on a long table in front of a lamp in a dark room as shown in the figure. The lamp is 15 cm tall and is placed 15 cm in front of the card. Which of the options shows the correct shadow cast by the card?",
+   "image": "questions/uceed2020/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which is the odd one out?",
+   "image": "questions/uceed2020/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the correct set of legs for Mr. Kumar to balance his body as he carries a heavy box.",
+   "image": "questions/uceed2020/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Front and back views of a solid are shown. Which of the options can be folded to form this solid?",
+   "image": "questions/uceed2020/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a paint splatter on a wall surface. A paint squeegee is pulled over it. Which of the options correctly represents the part of the pattern formed?",
+   "image": "questions/uceed2020/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The adjacent figure has six compartments. Each compartment consists of six squares. These squares are to be filled with six different colours in such a way that each row, each column and each compartment should have all six colours. Which of the options will replace the question marks?",
+   "image": "questions/uceed2020/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A giant creature is walking towards a group of buildings in the city. Which is the correct perspective from the creature’s point-of-view?",
+   "image": "questions/uceed2020/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options will replace the question mark?",
+   "image": "questions/uceed2020/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The figure shows a mechanism with a disc, two bars and a static surface connected to each other with hinges. The disc rotates about the hinge at its centre as shown. What is the path traced by point X (end point of the longest bar) in this planar set up?",
+   "image": "questions/uceed2020/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the correct representation of lighting for this scene, given that the lightening strike is the only light source.",
+   "image": "questions/uceed2020/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following lakes has the largest area?",
+   "image": "questions/uceed2020/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q58",
+   "number": 58,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the given options matches the patterns (1,2,3,4) with tiles (P,Q,R,S) correctly? A. 1-S, 2-P, 3-Q, 4-R B. 1-R, 2-Q,3-P, 4-S C. 1-Q, 2-S, 3-R, 4-P D. 1-R, 2-S, 3-P, 4-Q",
+   "image": "questions/uceed2020/q58.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q59",
+   "number": 59,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options correctly shows the silhouettes of the given image?",
+   "image": "questions/uceed2020/q59.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q60",
+   "number": 60,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Three rings are shown in the figure. They roll in the specified directions and stop when centres of all the rings coincide at line XX’. What pattern would they make?",
+   "image": "questions/uceed2020/q60.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q61",
+   "number": 61,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Figure shows a clothes line attached to four independent pulleys P, Q, R & S. Which of the options represent the correct rotation of pulleys that would result in lowering the clothes line?",
+   "image": "questions/uceed2020/q61.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q62",
+   "number": 62,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options will replace the question mark?",
+   "image": "questions/uceed2020/q62.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q63",
+   "number": 63,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Assume that the English alphabet was redesigned, and the new alphabet had alternating upper case and lower case letters. The alphabet starts with uppercase A, and 1) all upper case letters were rotated clockwise by 90 degrees 2) all lower case letters were rotated anti-clock wise by 90 degrees Using the new alphabet, the word “HELP” would be written as:",
+   "image": "questions/uceed2020/q63.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q64",
+   "number": 64,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If the given figure represents a cube in 3D, which of the options correctly represents its views from different sides?",
+   "image": "questions/uceed2020/q64.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q65",
+   "number": 65,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A square is cut into 4 pieces. One of the pieces is shown on the left and the remaining three are in the options. Which of the options is NOT a part of the square?",
+   "image": "questions/uceed2020/q65.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q66",
+   "number": 66,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "In the figure given below which of the options will replace the question mark?",
+   "image": "questions/uceed2020/q66.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q67",
+   "number": 67,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options can be associated with all the objects?",
+   "image": "questions/uceed2020/q67.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q68",
+   "number": 68,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Select the correct option.",
+   "image": "questions/uceed2020/q68.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b1",
+   "number": 69,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "Sketching (30 minutes – 60 marks) Prof. Shastri was checking maths papers when she got a call from her husband. Mr. Shastri was upset that she forgot the diet lunch box that he had specially prepared for her. He was also annoyed that she left the dining table in a mess with all her papers and books piled up. He further accused her of cheating on her diet by eating canteen Pakodas and Aloo Parathas for lunch. Prof. Shastri tried to pacify him by saying that she had been working since morning as she needed to finish checking papers and writing her research proposal by 5 pm that evening and that she even had a headache from skipping lunch. Mr. Shastri was not convinced and reminded her that she hadn’t even read the diet book he had sent and was probably using it as a paper weight in her office. He concluded that she wasn’t serious about her health and proceeded to declare that he will not be cooking for her from then on. Prof. Shastri hung up the phone and in frustration ordered her fifth cup of tea from the canteen and her second plate of Pakodas. From the above description, sketch Prof. Shastri’s desk from her usual point of view. Note: • Make pencil sketches only • Do not use colours • Do not draw Prof. Shastri Evaluation Criteria: • Observation • Imagination • Selection & composition of objects • Quality of line • Presentation • Attention to detail",
+   "image": "questions/uceed2020/partb1.webp",
+   "options": [],
+   "marks": 60,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  }
+ ],
+ "part_b": {
+  "marks": 60,
+  "duration_min": 30
+ }
+}

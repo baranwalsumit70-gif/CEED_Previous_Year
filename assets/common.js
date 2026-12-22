@@ -18,13 +18,22 @@ export async function rpc(fn, args = {}, { keepalive = false } = {}) {
   }
   const headers = { 'Content-Type': 'application/json', apikey: key };
   if (/^eyJ/.test(key)) headers.Authorization = `Bearer ${key}`; // legacy anon key (JWT)
+  // Never wait for ever: give up after 10 seconds (the admin page may upload images, so it gets longer).
+  const limit = fn.startsWith('ceed_admin') ? 60000 : 10000;
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), limit);
   let res;
+  let text;
   try {
-    res = await fetch(`${base}/rest/v1/rpc/${fn}`, { method: 'POST', headers, body: JSON.stringify(args), keepalive, cache: 'no-store' });
+    res = await fetch(`${base}/rest/v1/rpc/${fn}`, { method: 'POST', headers, body: JSON.stringify(args), keepalive, cache: 'no-store', signal: ctl.signal });
+    text = await res.text();
   } catch (_) {
-    throw new ApiError(0, 'Network error. Check your internet connection and try again.');
+    throw new ApiError(0, ctl.signal.aborted
+      ? `The test server did not answer within ${limit / 1000} seconds. Please try again.`
+      : 'Network error. Check your internet connection and try again.');
+  } finally {
+    clearTimeout(timer);
   }
-  const text = await res.text();
   let data = null;
   try { data = text ? JSON.parse(text) : null; } catch (_) { data = text; }
   if (!res.ok) {

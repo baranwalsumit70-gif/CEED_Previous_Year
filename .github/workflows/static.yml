@@ -31,6 +31,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      # Stops the deployment (the old site stays online) if a data file or image is missing or broken
+      - name: Check papers, answers and images
+        run: python3 tools/validate.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

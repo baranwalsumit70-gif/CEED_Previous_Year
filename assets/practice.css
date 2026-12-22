@@ -1,0 +1,94 @@
+/* Styles for practice.html, on top of app.css (pages) and exam.css (question screen). */
+
+/* ---------- pages ---------- */
+.page > h1 { margin-bottom: 6px; }
+.page > h2 { margin: 32px 0 10px; }
+.crumb { margin: 0 0 8px; font-weight: 600; }
+.app-header .theme-toggle { margin-left: auto; }
+.exam-switch { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 16px; }
+.exam-switch [aria-selected="true"], .exam-switch [aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+.year-list { display: grid; gap: 10px; }
+.year-row { display: flex; justify-content: space-between; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding: 14px 18px; }
+.year-row p { margin: 2px 0 0; }
+.start-card { margin: 18px 0; }
+.start-row { display: flex; justify-content: space-between; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding: 16px 20px; }
+.start-row + .start-row { border-top: 1px solid var(--border); }
+.start-row p { margin: 2px 0 0; }
+.links { gap: 10px 20px; margin-top: 16px; }
+.notice { background: var(--warn-bg); color: var(--warn); border-radius: 8px; padding: 10px 14px; max-width: 800px; }
+.load-error { max-width: 620px; margin: 40px auto; padding: 24px; }
+.load-error p { margin: 10px 0 18px; overflow-wrap: anywhere; }
+code { font-size: .93em; background: var(--surface-2); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
+.pdf-actions { margin-bottom: 12px; }
+.pdf-frame { width: 100%; height: 80vh; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+
+/* ---------- result, review, key ---------- */
+.stats { display: flex; flex-wrap: wrap; gap: 14px 34px; padding: 20px; margin: 16px 0; align-items: flex-end; }
+.stat b { display: block; font-size: 22px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat span { font-size: 13px; color: var(--muted); }
+.stat.main b { font-size: 34px; color: var(--primary); }
+.review { display: grid; gap: 16px; }
+.review-card { padding: 16px 18px; min-width: 0; }
+.review-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.review-card.correct .verdict-text { color: var(--ok); }
+.review-card.wrong .verdict-text { color: var(--bad); }
+.review-card.partial .verdict-text { color: var(--warn); }
+.compare { display: flex; flex-wrap: wrap; gap: 10px 40px; margin: 14px 0 0; }
+.compare dt { font-size: 13px; color: var(--muted); }
+.compare dd { margin: 0; font-weight: 700; }
+.key-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.key-cell { width: 100%; height: 100%; min-height: 44px; display: flex; gap: 10px; align-items: baseline; text-align: left; padding: 9px 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
+.key-cell:hover { border-color: var(--primary); }
+
+/* ---------- question screen ---------- */
+.practice .qn { font-size: 16px; }
+.practice .x-qhead .x-btn { padding: 6px 10px; }
+.practice .x-top { overflow: hidden; }
+.practice .x-top .theme-toggle { background: transparent; color: #fff; border-color: #777; }
+.practice .x-link { white-space: nowrap; }
+.practice .x-cand.x-pal-toggle { display: none; }
+.practice .x-cand .spacer { flex: 1; }
+.practice .x-qimg-wrap img { position: relative; }
+/* the page has the creator strip above the question screen */
+.practice.cbt { height: calc(100vh - var(--cb-h, 32px)); height: calc(100dvh - var(--cb-h, 32px)); }
+.practice .x-answer label.ah { display: block; }
+.nat-input { max-width: 260px; font-size: 18px; }
+.nat-hint { color: var(--bad); min-height: 20px; margin: 6px 0 0; }
+.check-btn { margin-top: 14px; }
+.verdict { margin-top: 10px; padding: 10px 12px; border-radius: 6px; font-weight: 600; background: var(--surface-2); }
+.verdict.correct, .verdict.bonus { background: var(--ok-bg); color: var(--ok); }
+.verdict.wrong { background: var(--bad-bg); color: var(--bad); }
+.verdict.partial { background: var(--warn-bg); color: var(--warn); }
+.img-error { max-width: 460px; padding: 16px; margin: 0; text-align: center; color: #1b2230; }
+.img-error code { color: var(--text); }
+.zoom-bar { margin-bottom: 10px; }
+@media (max-width: 1000px) { .practice .x-cand.x-pal-toggle { display: flex; } }
+@media (max-width: 640px) {
+  .app-header { padding: 0 12px; gap: 8px; }
+  .app-header .brand-name { display: none; }
+  .app-header .top-nav { margin-left: 0; }
+  .page { padding: 20px 14px 48px; }
+  .practice .x-qtype { display: none; }
+  .practice .x-actions .x-btn { flex: 1 1 auto; }
+}
+
+/* ---------- dark mode (question pictures keep their white paper) ---------- */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #12161d; --surface: #1b212b; --surface-2: #232a36; --border: #323b49; --border-strong: #4a5567;
+  --text: #e9edf4; --text-2: #b9c2d0; --muted: #98a3b5;
+  --primary: #6ea8ee; --primary-600: #8bbaf3; --primary-50: #22344d; --primary-100: #2c4568;
+  --ok: #6fd07a; --ok-bg: #1b3521; --bad: #ff9a92; --bad-bg: #442322; --warn: #f0c566; --warn-bg: #3b301a;
+}
+[data-theme="dark"] .btn-primary, [data-theme="dark"] .exam-switch [aria-selected="true"], [data-theme="dark"] .exam-switch [aria-pressed="true"] { background: #2f74c7; border-color: #2f74c7; color: #fff; }
+[data-theme="dark"] .app-header, [data-theme="dark"] .modal { background: var(--surface); }
+[data-theme="dark"] .input { background: var(--surface-2); }
+[data-theme="dark"] .cbt { --x-line: #323b49; --x-panel: #171c25; --s-nv-bg: #2c3441; --s-nv-bd: #566176; background: var(--surface); color: var(--text); }
+[data-theme="dark"] .cbt .x-actions, [data-theme="dark"] .cbt .x-side, [data-theme="dark"] .cbt .x-submit, [data-theme="dark"] .cbt .x-legend { background: var(--surface); }
+[data-theme="dark"] .cbt .x-qtype, [data-theme="dark"] .cbt .x-answer .ah { color: var(--text-2); }
+[data-theme="dark"] .cbt .qs.not_visited { color: var(--text); }
+[data-theme="dark"] .cbt .x-btn:not(.primary):not(.submit), [data-theme="dark"] .cbt .opt, [data-theme="dark"] .cbt .x-tab:not(.on) { background: var(--surface-2); color: var(--text); border-color: var(--border-strong); }
+[data-theme="dark"] .cbt .opt .mk { background: transparent; }
+[data-theme="dark"] .cbt .opt[aria-checked="true"] { background: #22344d; border-color: #6ea8ee; }
+[data-theme="dark"] .cbt .x-timer.warn { background: var(--bad-bg); color: var(--bad); animation: none; }
+[data-theme="dark"] .zoom-wrap { background: #0d1015; }

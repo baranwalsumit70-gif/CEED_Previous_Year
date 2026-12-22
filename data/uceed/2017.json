@@ -1,0 +1,1457 @@
+{
+ "exam": "UCEED",
+ "year": 2017,
+ "title": "UCEED 2017 (full paper)",
+ "duration_min": 180,
+ "total_marks": 300,
+ "scheme_source": "Official UCEED 2017 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section A: Numerical Answer Type",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section B: Multiple Selection Questions",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section C: Multiple Choice Questions",
+   "type": "MCQ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A 12cm x 12cm x 12cm wooden cube is painted and its four views are shown below. This cube is sliced into 64 smaller equal sized cubes of 3cm x 3cm x 3cm. How many of these small cubes will have exactly one green face and exactly one orange face in the same cube?",
+   "image": "questions/uceed2017/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The following figure is cloned and the cloned figure is reflected along the XY axis. How many rectangles are present in the resultant figure?",
+   "image": "questions/uceed2017/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below are pieces of a regular polygon. How many sides does the polygon have?",
+   "image": "questions/uceed2017/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many different types of characters appear in the figure given below?",
+   "image": "questions/uceed2017/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many fonts are used in the given set of words?",
+   "image": "questions/uceed2017/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A shopkeeper is offering discounts for the festive season. The discount is based on a series. The following table depicts the first five combinations of this series. The purchase amount and discount are in rupees. How much is the discount for a purchase of Rupees 75,000?",
+   "image": "questions/uceed2017/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Given the following equation, how many parrots are equal to one elephant?",
+   "image": "questions/uceed2017/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many of the alphabets using the font shown below when flipped on the horizontal axis, can still be read as capital alphabets in the same font?",
+   "image": "questions/uceed2017/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below in figure 1 is a layout of a chess board with one knight and several pawns. Given that the knight cannot land on any square that has a pawn, but can jump over it, the pawns cannot move, and the knight moves on a chess board as shown in figure 2, what is the least number of steps required for the knight to reach square x?",
+   "image": "questions/uceed2017/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below is a fan with red coloured patterns on it. When it rotates, the patterns make circles. How many red circles will be seen when the fan rotates?",
+   "image": "questions/uceed2017/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Figure 1 has been constructed by overlapping some alphabets. Assuming the alphabets may be rotated, how many alphabets from figure 2 cannot be overlapped to fit within figure 1?",
+   "image": "questions/uceed2017/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Two gears A and B with red arrows are shown below. Gear A rotates in clockwise direction. How many complete rotations does the gear B have to make for the red arrows to meet?",
+   "image": "questions/uceed2017/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Figure 1 is an image composed of partial circles. Some cuts in the circles form the corners of triangles as shown in Figure 2. What is the total number of triangles whose three corners are formed by three circles?",
+   "image": "questions/uceed2017/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "There are two discs, one with numbers and other with three cut-outs as shown in the figure 1 and are overlapped as shown in figure 2. For every second, the numbered disc rotates two numbers in anti-clockwise direction and the cut-out disc rotates one number in the clockwise direction. If the arrangement at zero second is as shown in figure 2, what will be the number inside the pentagonal cut-out at 5 seconds?",
+   "image": "questions/uceed2017/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Figure 1 is formed by a black square inscribed in a white circle which in turn is inscribed in another black square of side 2 cm as shown. If a point is chosen at random inside figure 1, what is the probability that the point will be in the area shaded black?",
+   "image": "questions/uceed2017/q15.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Two discs shown below are spun randomly and they come to rest after some time. What is the probability that the sum of the two numbers in the two discs pointed by the red arrows equals seven or more?",
+   "image": "questions/uceed2017/q16.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below are two views of the same 3D object. How many non-contiguous surfaces are there in the object?",
+   "image": "questions/uceed2017/q17.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Sharmila takes the office bus home every day in the evening. She takes the five o' clock bus and gets off exactly at six o' clock at the bus stop nearest to her house. Her husband driving from home picks her up at the bus stop, and they drive back home. One day Sharmila decided to take the four o' clock bus and reached her bus stop at five o' clock. Thinking that her husband won't be able to pick her up earlier than usual, she decided to walk home. At some point during her walk, her husband picked her up and they reached home ten minutes earlier than they usually reach home. Assuming that Sharmila's husband always drives at a constant speed, and that on this occasion he left home as usual, how long (in minutes) Sharmila walked before she was picked up?",
+   "image": "questions/uceed2017/q18.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A 3 × 3 grid as shown in figure 1 is to be filled with numbers 1 to 9 according to the following rules: - 8 is above 9 and to the right of 2 - 3 is to the right of 7 and above 9 which is to the left of 4 - 2 is to the left of 5 - 7 is above 6 and 2 - 1 is above 5 - ‘To the left of’ or ‘to the right of’ means in the same row - ‘Above’ or ‘below’ means in the same column What is the sum of the three numbers in the middle row?",
+   "image": "questions/uceed2017/q19.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A greenhouse constructed in the shape of a hemi-spherical dome houses a cuboid structure as shown in the given figure. The top four corners of the cuboid just touch the inside of the hemi- sphere. The diameter of the hemi-sphere is 20 m. The centre of the base of the cuboid and the centre of the base of the hemi-sphere coincide. A ladder AB is placed from one corner of the cuboid as indicated by the point B, reaching the centre of the top surface of the cuboid as indicated by the point A. What is the length of the ladder AB?",
+   "image": "questions/uceed2017/q20.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the sculpture(s) given below belong(s) to the Gandhara style?",
+   "image": "questions/uceed2017/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Consider a scenario in India in the year 2000: Women from several nomadic tribes are in danger of having complicated pregnancies. At times, they have little or no knowledge of pregnancy or childbirth related ailments, interventions and government schemes. The problem is worsened by the fact that women’s literacy within these communities is low and since they keep moving from place to place, access to electricity is low. An NGO decides to address this problem and hopes to improve maternal health in this community through information dissemination. Which of the following could be effective in communicating this information to this community? I. Smartphone applications II. Smart watches with health monitoring sensors III. Camps and workshops IV. Folk songs V. Radio VI. Folk theatre VII. Pregnancy tracking websites VIII. Posters IX. Printed booklets A. I, II, VII B. IV, VI C. V, III D. VIII, IX",
+   "image": "questions/uceed2017/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the statement(s) is/are TRUE for the photos given below? A. There are only two mammals B. There are only two reptiles C. There are only two fishes D. There is only one bird",
+   "image": "questions/uceed2017/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Consider the following paragraphs: Somewhere, on some remote planet set at precisely the right distance from a star of just the right magnitude and the right temperature, on the other side of our galaxy, there is at this moment a committee nearing the end of a year-long study of our own tiny, provincial solar system. The intelligent beings of that place are putting their signatures (numbers of some sort, no doubt) to a paper which asserts, with finality, that life is out of the question here and the place is not worth an expedition. Their instruments have detected the presence of that most lethal of all gases, oxygen, and that is the end of that. They had planned to come, bringing along mobile factories for manufacturing life-giving ammonia, but what’s the use of risking strangulation? The only part of this scenario that I really believe in is that committee. I take it as an article of faith that this is the most fundamental aspect of nature that we know about. If you are going to go looking for evidences of life on other celestial bodies, you need special instruments with delicate sensors for detecting the presence of committees. If there is life there, you will find consortia, collaborating groups, working parties, all over the place. At least this is true for our kind of life. Which of the following statements is/are TRUE of the paragraph above? A. The author suggests that bureaucratic committees waste a lot of time before taking decisions on important projects. B. The basic error in the passage is in the assertion that oxygen can be a lethal gas. C. Past the veneer of sarcasm, the author admits to a deep faith in the fundamental human urge to collaborate and consort in all large endeavours. D. Whether as numerals or symbols, the author believes in the universality of numbers as a language that transcends boundaries.",
+   "image": "questions/uceed2017/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Consider the following paragraph: A central part of disgust’s pathology is the bifurcation of the world into the “pure” and the “impure”—the construction of a “we” who are without flaw and a “they” who are dirty, evil, and contaminating. Much bad thinking about international politics shows the traces of this pathology, as people prove all too ready to think about some group of others as black and sullied, while they themselves are on the side of the angels. We now notice that this very deep- seated human tendency is nourished by many time-honored modes of storytelling to children, which suggest that the world will be set right when some ugly and disgusting witch or monster is killed, or even cooked in her own oven. Many contemporary stories for children purvey the same worldview. We should be grateful for artists who suggest to children the world’s real complexity: the Japanese filmmaker Hayao Miyazaki, for example, whose wild and fantastic films contain a view of good and evil that is both gentler and more nuanced, in which dangers may come from such real and complex sources as decent humans’ relation to the environment; or Maurice Sendak, whose Max, in Where the Wild Things Are—which has now become an impressive film— romps with monsters that represent his own inner world and the dangerous aggression that lurks there. Nor are the monsters even entirely hideous; for the hatred of one’s own internal demons is a frequent source of the need to project them outward onto others. Stories learned in childhood become powerful constituents of the world we inhabit as adults. Which of the following statements is/are TRUE of the paragraph above? A. The ability to feel concern and to respond with sympathy and imaginative perspective is a deep part of our evolutionary heritage. B. Traditional storytelling often feeds a deep-seated human tendency to divide the world into binaries, such as pure-impure, us-them, etc., nurturing a pathology that needs to be brought in check. C. Children’s stories need not be a matter of much concern, since the world of adults is complex enough to comfortably accommodate and/or mitigate the tendencies reflected in such tales. D. Hayao Miyazaki and Maurice Sendak are held up as exemplars of a new, more nuanced kind of storytelling, that carries the possibility of a changed relationship with the self and the world.",
+   "image": "questions/uceed2017/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Read the three statements below, and the conclusions deduced from these statements. Statements: All letters of the Greek alphabet have symbol-to-sound mapping. Some letters of the Greek alphabet are aspirated plosives. All aspirated plosives in Greek are consonants in Greek. Based on the above, which of the conclusions actually follows from the statements? A. Some consonants are aspirated plosives. B. Some consonants have symbol-to-sound mapping. C. All aspirated plosives are letters of the Greek alphabet. D. No letters of the Greek alphabet are consonants.",
+   "image": "questions/uceed2017/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the visual element(s) is/are part of the design shown below? The element(s) may be rotated or scaled.",
+   "image": "questions/uceed2017/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the figure(s) can be drawn by neither lifting the pen nor redrawing the line?",
+   "image": "questions/uceed2017/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is a design pattern. Which of the given option(s) can be used as blocks to print the given pattern?",
+   "image": "questions/uceed2017/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below are fractal images generated by the repetition and scaling of basic units (shown next to the fractal). Which of the option(s) has/have the correct basic unit?",
+   "image": "questions/uceed2017/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is a print roller. Which of the given option(s) is/are partly or fully printed using the roller?",
+   "image": "questions/uceed2017/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is a wooden partition with hinges along KK, LL, MM, NN and OO. The partitions are folded in such a way that only two panels are to be visible side by side at any time. Which of the given option(s) showing the folds is/are possible?",
+   "image": "questions/uceed2017/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Consider the following paragraph: “Imagine a gigantic banquet. Hundreds of millions of people come to eat. They eat and drink to their hearts’ content—eating food that is better and more abundant than at the finest tables in ancient Athens or Rome, or even in the palaces of medieval Europe. Then, one day, a man arrives, wearing a white dinner jacket. He says he is holding the bill. Not surprisingly, the diners are in shock. Some begin to deny that this is their bill. Others deny that there even is a bill. Still others deny that they partook of the meal. One diner suggests that the man is not really a waiter, but is only trying to get attention for himself or to raise money for his own projects. Finally, the group concludes that if they simply ignore the waiter, he will go away. This is where we stand today on the subject of global warming. For the past 150 years, industrial civilization has been dining on the energy stored in fossil fuels, and the bill has come due. Yet, we have sat around the dinner table denying that it is our bill, and doubting the credibility of the man who delivered it.” So said Naomi Oreskes in “Merchants of Doubt”. Which of the statements reflect/s the author’s position: A. Global warming is due to our usage of fossil fuels. B. Global warming may not be man-made, but it is still real. C. Some are sceptical of what science is telling us about global warming. D. Some are not willing to take responsibility for global warming.",
+   "image": "questions/uceed2017/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Given below are images of sculpture, furniture and buildings. Which of the statement(s) is/are TRUE for the images given below? A. M and L are by the same designer B. P and Q are by the same designer C. L and N are by the same designer D. P and R are by same architect",
+   "image": "questions/uceed2017/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the statement(s) is/are TRUE? A. Agricultural activities and use of fertilizers leads to higher nitrous oxide concentration B. Deforestation leads to decrease in carbon dioxide due to human activities C. Oxygen and ozone are not greenhouse gases D. Global warming leads to sea level rise",
+   "image": "questions/uceed2017/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the pieces given below can be joined together to form a complete cube?",
+   "image": "questions/uceed2017/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Given all the batteries in the circuits shown below are of same voltage and all the bulbs are of same wattage, and the internal resistance is negligible in all the cases, which of the statement(s) is/are TRUE? A. Bulbs in circuit Q and R will have same intensity B. Bulbs in circuit P and R will have same intensity C. Bulb in circuit Q will be the brightest D. Bulb in circuit S will not glow",
+   "image": "questions/uceed2017/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Figure 1 shows an unfolded view of a box. The dotted lines depict the folding lines. The options show four fully folded boxes. Identify the box(es) that can be unfolded as figure 1?",
+   "image": "questions/uceed2017/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "When force is applied on arms P and Q in the direction indicated by the arrows, R and S move away from each other. When that force is removed, R and S fall back towards each other. Which of the option(s) satisfies (satisfy) the above condition?",
+   "image": "questions/uceed2017/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the option(s) given below can fit in the empty box?",
+   "image": "questions/uceed2017/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following statements is/are TRUE about sound? A. As you tighten a drum skin, the sound made when you beat it gets lower in pitch. B. As the water level in a bottle increases, the sound made when you blow over the top of it gets lower in pitch. C. As the water level in a bottle decreases, the sound you make when you tap on the mouth, periodically gets lower in pitch. D. When you hit a steel plate to make a loud sound and then hold the edge of the plate tightly between your fingers, the sound becomes higher in pitch.",
+   "image": "questions/uceed2017/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below are photographs of same objects using different settings. Given that the lighting conditions were constant in all, which of the following statement(s) is/are TRUE? A. All the photographs are of equal exposure B. The third photograph was taken with a moving camera C. The photographs are in the order of small to large aperture size D. The third photograph was taken with a higher shutter-speed compared to the first photograph",
+   "image": "questions/uceed2017/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "When photographs are taken on bright sunny days, there is a possibility of an intense glare appearing in the photograph. Which action(s) can be taken to avoid the glare? A. Change the angle of the camera B. Open up the aperture to its maximum C. Attach a lens hood D. Use a polarizing filter",
+   "image": "questions/uceed2017/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the option(s) describe(s) the films shown below in the correct order? A. Animation, Adventure, Interview, Fantasy, Comedy, Documentary B. Comedy, Adventure, Documentary, Science-Fiction, Mystery, Action C. Animation, Adventure, Documentary, Action, Film Noir, War D. Comedy, Drama, Action, Science-Fiction, Romance, Thriller",
+   "image": "questions/uceed2017/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown on the left is the logo of Beijing Olympics. Which of the pictogram(s) was/were used in the same Olympics?",
+   "image": "questions/uceed2017/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Read the poem given below and identify the Rasa in it. Ashadha’s ending on the mountain found Him weakened, gold ring slipping from his wrist, And mixed his pleasure when a cloud came down So playfully to hug the summit mist, As elephants in heat will butt the ground. In tears withheld he took that fall from grace, From wealth attending on the King of Kings. The otherworld that brimmed in cloudy air Was still discomfort when far longing brings A breath to hold him to that neck’s embrace. With now the rainy month stood close at hand, To fresh Kutaja blooms he adds his plea And asks most courteously the cloud bring news Of welfare to his loved-one—words that she, Revived to hear of him, will understand. A. Veera often translated as Valour B. Hasya often translated as Comic C. Adbhuta often translated as Wonder D. Shringara often translated as Love",
+   "image": "questions/uceed2017/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An oxymoron is a figure of speech in which contradictory images or words are juxtaposed in order to intensify a statement or to produce a heightened poetic effect. Which of the statements given below is NOT an oxymoron? A. We eat in order to live, not live in order to eat. B. Still-waking sleep, that is not what it is! C. No light, but rather darkness visible. D. To that bad eminence; and from despair.",
+   "image": "questions/uceed2017/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the option that will replace the question mark.",
+   "image": "questions/uceed2017/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shape P is folded along the dotted lines to form shape Q and then folded again to form shape R. Identify the pattern on the backside of P.",
+   "image": "questions/uceed2017/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An image strip is cut into four pieces. Identify the correct sequence that will complete the image correctly. A. Q, R, P, S B. Q, P, S, R C. P, S, Q, R D. R, P, S, Q",
+   "image": "questions/uceed2017/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the option that will replace the question mark.",
+   "image": "questions/uceed2017/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Each of the shapes is associated with one or more alphabets. Identify the alphabet(s) for the last shape. A. H B. HF C. G D. J",
+   "image": "questions/uceed2017/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the option that will replace the question mark.",
+   "image": "questions/uceed2017/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The object shown below is rotated by 180 degrees about the X axis in the anticlockwise direction as seen from the top. Identify the trail left by the orange blobs when seen from the top.",
+   "image": "questions/uceed2017/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which shape will exactly fit with Figure 1 without leaving any gaps, given that the shapes can be rotated?",
+   "image": "questions/uceed2017/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A cube, a cuboid, a cone and a sphere were developed from an experimental material. In vacuum, the combined mass of the cuboid and the sphere is equivalent to the combined mass of the cube and the cone. The mass of the cuboid is equivalent to the combined mass of the sphere and the cone. The sphere weighed 2 kilograms and occupied a volume of 62.5 cubic cm in vacuum. One of the properties of this material is such that the length of the side of the cube doubles when exposed to air. How many cubes are needed to fill a tank of dimension 50 cm x 50 cm x 50 cm in air? A. 1000 B. 125 C. 100 D. 81",
+   "image": "questions/uceed2017/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are the different views of the same ball. Identify its top view.",
+   "image": "questions/uceed2017/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q58",
+   "number": 58,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the odd one out.",
+   "image": "questions/uceed2017/q58.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q59",
+   "number": 59,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The enclosed yellow shape within the letter ‘b’ is called a counter. Which option has the red shape as the counter?",
+   "image": "questions/uceed2017/q59.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q60",
+   "number": 60,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a schematic figure of two rows of test tubes with the ground shadows seen from the top. The test tubes are of varying heights. Identify the set of test tubes that cast the shadows.",
+   "image": "questions/uceed2017/q60.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q61",
+   "number": 61,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A naughty kid plays with a clock kept on a table as shown below. She changes the hour and minute hands clockwise adding 8 hours and 45 minutes to the time and places the clock by rotating 270 degrees anti-clock wise. Identify the option that shows the modified time?",
+   "image": "questions/uceed2017/q61.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q62",
+   "number": 62,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "In 2001, one lakh people (10% of the total population) of a city used private vehicles and 50% of the population used public transportation. In 2011, there was a decadal growth of 10% and it was observed that five lakh people used public transportation, while 2 lakh people used private vehicles. Which pie chart depicts the transportation mode usage in 2011?",
+   "image": "questions/uceed2017/q62.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q63",
+   "number": 63,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "In a school of 600 students, 10% played football, hockey and cricket while 60 were engaged in other sports. 18% of the students played football while 90 played cricket exclusively. 60 students played both football and cricket. 66 students played hockey exclusively and another 11% played both hockey and cricket. Which option represents the school?",
+   "image": "questions/uceed2017/q63.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q64",
+   "number": 64,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A cube of side 10 cm is merged with a square pyramid of base 10 cm and height 15 cm. The centers of the base for both the objects are aligned. Identify the top view of the resultant figure from the options given below.",
+   "image": "questions/uceed2017/q64.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q65",
+   "number": 65,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Following operations, in the given order have been performed on the figure shown in the box. i. Rotate 180° ii. Flip horizontal (about an axis perpendicular to the plane of the computer screen) iii. Rotate 180° iv. Flip vertical (about an axis perpendicular to the plane of the computer screen) Identify the resultant figure.",
+   "image": "questions/uceed2017/q65.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q66",
+   "number": 66,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If gear ‘P’ is the driving gear and rotates clockwise, which of the following statements is true? A. Q will rotate clockwise and S will rotate anticlockwise B. R and T both will rotate anticlockwise C. R will rotate clockwise and U will rotate anticlockwise D. S will rotate anticlockwise and U will rotate clockwise",
+   "image": "questions/uceed2017/q66.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q67",
+   "number": 67,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The image in the box on the left hand side shows the open and closed positions for a metal stand. The other two images show the various joints in the stand. If a fixed joint is denoted by ‘f’ and a hinged joint is denoted by ‘h’ then which of the options is correct? A. P-f ; Q-h ; R-f ; S-h ; T-h ; U-f ; V-f B. P-h ; Q-h ; R-h ; S-f ; T-h ; U-f ; V-h C. P-f ; Q-h ; R-f ; S-h ; T-h ; U-h ; V-h D. P-f ; Q-h ; R-f ; S-f ; T-h ; U-h ; V-h",
+   "image": "questions/uceed2017/q67.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q68",
+   "number": 68,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Three holes have been drilled through a cube of size 5 x 5 x 5 units. From the options given, identify the form that can fill the holes perfectly?",
+   "image": "questions/uceed2017/q68.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q69",
+   "number": 69,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The image in the box given below shows a 3D object. Only one of the options shows the same object from a different view. Identify it.",
+   "image": "questions/uceed2017/q69.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q70",
+   "number": 70,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Given below is a list of ten idioms with animal/bird/fish/insect origins. Each of the four options contains four meanings. Identify the option that contains four correct meanings for any four of the idioms. I. The elephant in the room II. Hold your horses III. Pig headed IV. Wild goose chase V. Wolf down VI. Red herring VII. Go to the dogs VIII. Hogwash IX. Sacred cow X. Clam up A. Obvious, adamant, brave attempt, deteriorate B. Too big, Stubborn, devour, bluff C. Obstinate, foolish pursuit, subterfuge, rubbish D. Be patient, recalcitrant, clean up, protected interest",
+   "image": "questions/uceed2017/q70.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q71",
+   "number": 71,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Choose the set of words that will correctly complete the following five sentences from the word sets given in the options I. He (lays / lies) the book on the table. II. The new rules (affected / effected) positive changes in the school. III. The road through the mountains was (tortuous / torturous). IV. The nurse was able to (staunch / stanch) the bleeding. V. When rain threatens, fans are (reticent / reluctant) to buy tickets to the cricket match. A. lies, effected, tortuous, stanch, reluctant. B. lies, affected, torturous, staunch, reticent. C. lays, effected, torturous, staunch, reluctant. D. lays, effected, tortuous, stanch, reluctant.",
+   "image": "questions/uceed2017/q71.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q72",
+   "number": 72,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Our natural ______________ to focus on the unusual, the dramatic and the _________ is strengthened ______________ by newspapers and other media, but our interest __________ quickly as well. A. aversion, grotesque, considerably, increases B. penchant, unique, inestimably, intensifies C. proclivity, new, immeasurably, wanes D. dislike, bizarre, greatly, diminishes",
+   "image": "questions/uceed2017/q72.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q73",
+   "number": 73,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the option that will bisect the given shape into two identical shapes.",
+   "image": "questions/uceed2017/q73.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q74",
+   "number": 74,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are two metal bolts. Suppose they were to be rotated (at the same rate) in the two directions as shown by the two arrows respectively, what would happen to the distance between the two bolt heads? A. Move closer to each other B. Move farther apart from each other C. Remain at the same distance from each other D. The bolts cannot be rotated",
+   "image": "questions/uceed2017/q74.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q75",
+   "number": 75,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Three positions X, Y and Z are marked on the cutting edges of a pair of scissors as shown. Rank the points in terms of cutting strength from strongest to weakest. A. XYZ B. ZYX C. YXZ D. All are of equal strength",
+   "image": "questions/uceed2017/q75.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q76",
+   "number": 76,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The shapes given in the options can be used to cut figure 1 into a number of identical pieces. Which shape will cut figure 1 such that, all four symbols are included in each of the pieces, and no symbols are left over?",
+   "image": "questions/uceed2017/q76.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q77",
+   "number": 77,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The given figure 1 is cut into pieces. Identify the option whose pieces can be correctly assembled to form the figure 1.",
+   "image": "questions/uceed2017/q77.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q78",
+   "number": 78,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Below is an animation sequence of Raju playing with his hair. However except Frame no.1 all others seem to be mixed up. Choose the correct order. A. 1, 6, 7, 2, 4, 5, 2, 3 B. 1, 7, 2, 8, 4, 5, 3, 6 C. 1, 6, 5, 4, 8, 2, 7, 3 D. 1, 7, 2, 8, 4, 5, 3, 6",
+   "image": "questions/uceed2017/q78.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q79",
+   "number": 79,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An angry bird is flying in front of a pin-hole camera as seen in the picture below. If it flies back in the opposite direction, what would be the image cast on the inner wall of the camera?",
+   "image": "questions/uceed2017/q79.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q80",
+   "number": 80,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A short interview is being planned for live TV as described below: “We start with establishing the interview space, then close-up of the interviewer who introduces the interviewee. As the interview continues we shift between both of them as the questions are answered. After three questions, we end the interview showing both of them in the frame and then close with showing the interview space.” For filming it, four cameras 1, 2, 3 and 4 have been placed as seen in the image below. From the options given, choose the sequence that was most closely followed. A. 2, 4, 1, 4, 1, 4, 1, 4, 1, 2, 3 B. 3, 4, 1, 4, 1, 4, 1, 4, 1, 3, 2 C. 2, 4, 1, 3, 1, 4, 1, 4, 1, 4, 2 D. 2, 4, 1, 4, 1, 4, 1, 4, 1, 3, 2",
+   "image": "questions/uceed2017/q80.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q81",
+   "number": 81,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Two different views of a solid object are shown below. If viewed from a different direction as the arrows suggest, what would the view be?",
+   "image": "questions/uceed2017/q81.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q82",
+   "number": 82,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Ida is standing on the structure as shown below. She wants to reach points A, B or C, but she can only travel on a continuous surface. Which of the following statements is true? A. Ida will be able to reach only A and B B. Ida will be able to reach only C C. Ida will be able to reach only A and C D. Ida will be able to reach only A",
+   "image": "questions/uceed2017/q82.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q83",
+   "number": 83,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Water is kept in four identical beakers but made of four different materials—shiny tin, matt black tin, shiny stainless steel and blue colour plastic. When kept under the sun, with the same amounts of water and for the same amount of time, water in which of the beakers will be the hottest? A. Shiny tin beaker B. Shiny stainless steel beaker C. Blue colour plastic beaker D. Matt black tin beaker",
+   "image": "questions/uceed2017/q83.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q84",
+   "number": 84,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a one point perspective drawing where all the blocks except one share the same converging point. Identify the block.",
+   "image": "questions/uceed2017/q84.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q85",
+   "number": 85,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Below is a set of pictures that show the variety of domes used in Islamic architecture in India. Select the order in which the design of the domes were developed, from the 13th to the 18th centuries CE. A. ii, iii, iv, i, v B. iii, i , ii, iv, v C. iii, ii, i, iv, v D. ii, iii, v, i, iv",
+   "image": "questions/uceed2017/q85.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  }
+ ]
+}

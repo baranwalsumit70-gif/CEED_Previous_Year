@@ -1,0 +1,1018 @@
+{
+ "exam": "UCEED",
+ "year": 2026,
+ "title": "UCEED 2026 (Part A)",
+ "duration_min": 120,
+ "total_marks": 200,
+ "scheme_source": "Official UCEED 2026 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section 1: Numerical Answer Type (NAT)",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section 2: Multiple Select Questions (MSQ)",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section 3: Multiple Choice Questions (MCQ)",
+   "type": "MCQ"
+  },
+  {
+   "id": "s4",
+   "name": "Part B: Drawing (not auto-scored)",
+   "type": "SUBJECTIVE"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many times does the most used black coloured shape appear in the composition shown below?",
+   "image": "questions/uceed2026/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "In the image shown below, PQ = QR = QS = 2 units. Also, QT = TS = QU = UR. The points T and U are the centre points of the semicircles. What is the total area of shaded portions in square units?",
+   "image": "questions/uceed2026/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the number that you get when you divide the difference between the number of triangles and number of circles by the number of rectangles for the image shown below?",
+   "image": "questions/uceed2026/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below is the front and top views of two cubes. The red and blue cubes are made up of metal and wax respectively. Red cube is heated and is hot enough to melt wax in the blue cube. As shown in the front and top views, the red cube is moved along the path PQRS creating sharp edges and flat surfaces on the blue cube. What is the total number of surfaces the blue cube will have after the red cube reaches the point S?",
+   "image": "questions/uceed2026/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "One of the pots does not belong to the group of pots shown below. What is the number written on that pot?",
+   "image": "questions/uceed2026/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the number of different patterns on the capsules shown below?",
+   "image": "questions/uceed2026/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A composition made of letters is shown below. What is the total number of letters used to create this image?",
+   "image": "questions/uceed2026/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A sharpened pencil with eraser is shown in image P. How many sharpened pencils with erasers are in image Q?",
+   "image": "questions/uceed2026/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Several kettles are shown below. What is the total number of usable kettles that are designed to store and pour hot water?",
+   "image": "questions/uceed2026/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Given below are 8 triangular pieces of a puzzle made from the shape P. What is the three-digit number formed when these pieces are arranged correctly?",
+   "image": "questions/uceed2026/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Given below is a drawing on a sheet of paper. Make a cut along the solid arcs and fold the resulting semicircular rings at 90 degrees along the dotted lines. What is the number of raised semicircular rings after following these steps?",
+   "image": "questions/uceed2026/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A mobile screen has a dimension of 10 cm x 4 cm (height x width). A mobile user is viewing a picture in portrait mode and it occupies the entire screen. The user rotates the screen to landscape mode. After rotation, the height of the picture is now the width of the screen and its width gets reduced proportionately, leaving equal blank spaces on both sides of the picture. What is the area (in square centimeters) of the blank space on the left-hand side of the picture?",
+   "image": "questions/uceed2026/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What number will replace the question mark?",
+   "image": "questions/uceed2026/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A tank with internal dimension 10 cm x 10 cm x 10 cm (length x width x height) is fully filled with spherical marbles, each marble having a diameter of 1 cm. Each layer of marbles should have equal number of marbles. Water is then poured into the tank. What is the volume of water in cubic centimeters required to fill the voids? (Use π=22/7)",
+   "image": "questions/uceed2026/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Image P shows an object as seen from the top. Which of the objects given below will appear as shown in image P when viewed from the top? Consider all the objects are made with opaque solids.",
+   "image": "questions/uceed2026/q15.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Q, R, S and T are cut-out shapes used to create a composition shown in image P. These cut-out shapes could be rotated and combined without overlapping to create the composition. These cut-out shapes can also be repeated. What is/are the correct combination(s) that can be used to create the composition shown in image P?",
+   "image": "questions/uceed2026/q16.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Given below is a pattern P, composed of three different shapes 1, 2, and 3. Which options show the pattern(s) that is/are possible if the shape 2 is cut in half along the vertical axis, the shape 3 is rotated clockwise at the center by 45 degrees, and the shape 1 remains unchanged? Overlapping of shapes is not allowed.",
+   "image": "questions/uceed2026/q17.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Given below are five images P, Q, R, S and T. Each of these is rotated about its center. Which of the following statement(s) is/are TRUE? (Ignore minor variations due to pixelated appearance) A. Patterns Q, S and T will look the same when rotated by 60o B. Patterns Q, R and T will look the same when rotated by 120o C. Patterns P, S and T will not look the same when rotated by 60o. D. Patterns Q, R and T will look the same when rotated by 60o or 120o",
+   "image": "questions/uceed2026/q18.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In the image below, a combination of gears (1-5), pulley (6), weight (W), belts (connecting 1&2, 4&6) and a shaft drive is shown. The shaft rotates in the direction of the arrow without any horizontal translation. Which of the following statement is /are CORRECT? A. 5 rotates clockwise and W moves upwards. B. 4 rotates anticlockwise and W moves downwards. C. 5 and 4 rotate in opposite directions. D. 1 and 4 rotate in opposite direction.",
+   "image": "questions/uceed2026/q19.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following statements are TRUE for Ajrakh, Paithani, Kalamkari, Phulkari, Khes and Bandhani? A. All of the above are related to textiles of India. B. At least three of the above are painting techniques of India. C. Three of the above are artforms from Punjab. D. Two of the above are weaving crafts from India.",
+   "image": "questions/uceed2026/q20.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options is/are paintings by the artist M. F. Hussain?",
+   "image": "questions/uceed2026/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the below is a/are cinema camera maker(s)? A. RED B. ARRI C. Canon D. Wacom",
+   "image": "questions/uceed2026/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which Indian city/cities is/are designated by UNESCO as a Creative City, until 2024? A. Pune B. Kozhikode C. Gwalior D. Varanasi",
+   "image": "questions/uceed2026/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below are Indian vehicle number plates with colour codes. Which of the option/s is/are correct? A. R is a private vehicle B. P, S & U are private vehicles C. Q, R, T & X are commercial vehicles D. X is a defence vehicle",
+   "image": "questions/uceed2026/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "1, 2, 3 and 4 are photographs captured using a camera with a lens set at aperture P, Q, R or S. Which of the options is/are correct? A. P - 3 B. P - 2 C. R - 1 D. S - 3",
+   "image": "questions/uceed2026/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following image(s) can be created by the nib type illustrated below?",
+   "image": "questions/uceed2026/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of these photographs follow the Rule of Thirds?",
+   "image": "questions/uceed2026/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A continuous strip with a pattern is shown below. Which of the options given below is/are part of the continuous strip?",
+   "image": "questions/uceed2026/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A composition made using letters from a specific font is shown below. Some letters are repeated but there is no distortion, rotation, flip or any change in orientation. Letters are used in the original form as seen in the font. Which of the following words can be formed using the letters shown in the image below? A. note B. ghost C. short D. enter",
+   "image": "questions/uceed2026/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following statements is correct for a longitudinal marking provided at the centre of a road? A. A broken longitudinal line allows overtaking. B. A solid longitudinal line always permits overtaking. C. Longitudinal markings are meant only for aesthetics. D. Double solid lines may be crossed when overtaking a slow-moving vehicle.",
+   "image": "questions/uceed2026/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Four lines of text from a poem by E. E. Cummings is given below. may come home with smooth round stone as small as a world and as large as alone for whatever we may lose (like a you or a me) its always ourselves we find at sea One of the four lines is depicted in the images below. Identify the image which correctly represents one line of the poem.",
+   "image": "questions/uceed2026/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Samantha, Reema and Payal went late at night to visit an adventure place called The Mystery Spot. The place has a strange window-less room with white walls. One of the walls has a blue triangle and a red circle painted on it. The girls entered the room in turns. First, Samantha entered the room and came out telling that there were two shapes painted on the wall—one triangle and one circle. Then, Reema entered the same room and came out surprised as she saw only a triangle on the wall. Lastly, Payal entered the room and claimed that she saw only a circle on the wall. Which of the four statements is correct? A. When Samantha entered, the room was lit by a blue light. When Reema entered the room, the light was changed to white light and when Payal entered the room, the light was changed to red. B. When Samantha entered, the room was lit by a white light. When Reema entered the room, the light was changed to blue light and when Payal entered the room, the light was changed to red. C. When Samantha entered, the room was lit by a white light. When Reema entered the room, the light was changed to red light and when Payal entered the room, the light was changed to blue. D. When Samantha entered, the room was lit by a blue light. When Reema entered the room, the light was changed to red light and when Payal entered the room, the light was changed to white.",
+   "image": "questions/uceed2026/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options will replace the question mark?",
+   "image": "questions/uceed2026/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Given below are four letterboxes, three of them are written in the same font. Find the one which is written in a different font.",
+   "image": "questions/uceed2026/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Who is the first Indian to receive an Academy Award (Oscar)? A. Bhanu Athaiya B. A. R. Rahman C. Satyajit Ray D. M. Night Shyamalan",
+   "image": "questions/uceed2026/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are four options, each showing consecutive frames representing the movement of a pendulum of an old-style wall clock for an animation movie. Which is the correct option?",
+   "image": "questions/uceed2026/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Match the animals (1, 2, 3, 4) with their respective footprints (P,Q, R, S). A. 1-P, 2-R, 3-Q, 4-S B. 1-Q, 2-R, 3-S, 4-P C. 1-P, 2-S, 3-R, 4-Q D. 1-R, 2-S, 3-P, 4-Q",
+   "image": "questions/uceed2026/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the final image created if a circular transparent plastic sheet P printed with opaque shapes is folded in the sequence shown below.",
+   "image": "questions/uceed2026/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "ChatGPT is an extremely popular artificial intelligence (AI) chatbot from OpenAI. Which of the following options is the correct symbol/logo of ChatGPT?",
+   "image": "questions/uceed2026/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The word “HOME” was printed on a circular disc and a smaller disc from the center was cut and removed from it. Later, another disc was cut from the smaller disc in the same manner. Find the correct set of discs, if the discs were rotated.",
+   "image": "questions/uceed2026/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "P is a completed puzzle made of four-square pieces. If the four pieces are removed to play the puzzle again, which piece shown below will NOT fit into the final image?",
+   "image": "questions/uceed2026/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A delicious triangular shaped chocolate was left open at night. A mouse could smell the yummy chocolate and could not resist but eat some of it. The remaining chocolate is shown below. How many triangles (including partial) have been eaten? A. 23 B. 24 C. 25 D. 26",
+   "image": "questions/uceed2026/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Closely observe the effect of light and shadow caused by the Sun on the spheres P, Q, R and S. Which is the correct option? A. P =10 am Q = 10:30 am R = 12 noon S = 6 pm B. P = 3 pm Q = 6 am R = 12 noon S = 10:30 am C. P = 9:30 am Q = 3 pm R = 12 noon S = 9 am D. P = 10:30 am Q = 6 pm R =12 noon S = 1 pm",
+   "image": "questions/uceed2026/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The little ones of parents A, B, C, and D were separated by a 2D maze. Only one parent could find its baby. Identify the parent.",
+   "image": "questions/uceed2026/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the total number of capital letter ‘T’ shown in the image below? A. 12 B. 14 C. 16 D. 18",
+   "image": "questions/uceed2026/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If delulu = 010101, skibidi = 0010101, bussin = 010010, and ghosted = 0010010, then what is 010100? A. boujee B. mewing C. pookie D. cheugy",
+   "image": "questions/uceed2026/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options fits with the black solid figure and makes it a square?",
+   "image": "questions/uceed2026/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The following images show cave paintings from India. Which of the options is correct? A. P - Ellora, Q - Ajanta, R - Bhimbetka, S - Sittanavasal B. P - Ellora, Q - Ajanta, R - Jhalawar, S - Bhimbetka C. P - Ajanta, Q - Ellora, R - Bhimbetka, S - Sittanavasal D. P - Ajanta, Q - Ellora, R - Jhalawar, S – Bhimbetka",
+   "image": "questions/uceed2026/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The following image shows a set of letters in different fonts. Which of the options is the word formed by letters of the same font? A. knowing B. pester C. delight D. navel",
+   "image": "questions/uceed2026/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "P is a transparent glass filled with water as shown below. Q is a white cylinder with parallel lines printed around it. If the cylinder is viewed through the glass from the direction of the arrow, find the correct pattern observed.",
+   "image": "questions/uceed2026/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A toy is made with cardboard and rivets. As shown below, the two car cut-outs are attached on top of the parallel cardboard strips which should move when the child pushes or pulls the horizontal cardboard strip. Different linkage mechanisms are made with cardboard strips (rectangles) and connector pivots (circles). Black circles are fixed pivots (attached to the grey base) and white circles are moving pivots (not attached to the grey base). Which option will show a collision between the two cars?",
+   "image": "questions/uceed2026/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the total number of musical instruments in the image below? A. 27 B. 28 C. 26 D. 25",
+   "image": "questions/uceed2026/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are letters ‘e’ taken from four popular logos, arranged in a sequence. Which of the options is the correct sequence? A. Reliance – Nestle – Google – Acer B. Nestle – Reliance – Google – Acer C. Google – Nestle – Reliance – Acer D. Reliance – Google – Nestle – Acer",
+   "image": "questions/uceed2026/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are the key frames of a bird flying. Which of the following options is the correct order? A. 1 , 4, 5, 3, 2 B. 1, 4, 2, 5, 3 C. 1, 3, 4, 5, 2 D. 1, 5, 4, 2, 3",
+   "image": "questions/uceed2026/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a traditional metal artefact made using the lost-wax casting technique. What is this craft called? A. Bidriware B. Thewa C. Filigree D. Dokra",
+   "image": "questions/uceed2026/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A lever mechanism has Effort (E), Fulcrum (F) and Load (L). For example, a pair of scissors will have an order ‘EFL’ as shown in the image below. Similarly, choose the correct order for a Tweezer and a Nutcracker. A. Tweezer=EFL, Nutcracker=FEL B. Tweezer=FEL, Nutcracker=ELF C. Tweezer=FLE, Nutcracker=FEL D. Tweezer=LFE, Nutcracker=LFE",
+   "image": "questions/uceed2026/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the main purpose for the presence of water in a toilet bowl (Western Commode/ Water Closet)? A. To prevent back flow of sewer gases. B. To efficiently flush solid, semi-solid fecal matter. C. To regulate water temperature in plumbing lines. D. To neutralize acidic waste materials.",
+   "image": "questions/uceed2026/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b1",
+   "number": 58,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "[50 Marks] Mandatory question Drawing Krishna, an 8-year-old boy, is taking his pet dog – Scooby, for a walk in a park. Scooby is walking in front of Krishna. The boy is holding a 3 feet long leash in his left hand and an ice- cream cone in his right hand. Sky is clear and it is 5 o’clock in the evening. They are walking on a pathway which is lined with lamp posts on both the sides. These lamp posts are equidistant from each other. Scooby heard a sound, stopped walking, turned back and looked at Krishna. Draw this scene from the point of view of the dog. Evaluation Criteria: • Attention to details and observation (10 marks) • Sense of perspective (10 marks) • Visual composition (10 marks) • Quality of lines (10 marks) • Light and shade effect (10 marks) Note: • Make pencil sketches only • Do not use colours",
+   "image": "questions/uceed2026/partb1.webp",
+   "options": [],
+   "marks": 50,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b2",
+   "number": 59,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "[50 Marks] Mandatory question Design Aptitude Students often travel in long distance trains and stay at dormitories while going for interviews/exams from one city to another. During their travel and stay, students often struggle to keep their personal toiletries organized and accessible in toilets. Items may get misplaced, mixed up, or remain wet after use. Design a compact and portable toiletry organizer that helps students carry, store, and dry their items hygienically. It should be secure, easy to maintain and identifiable as a personal belonging. Sketch your design showing: a. How it looks in open condition for use. b. How it looks when packed and ready for carrying. Evaluation Criteria: • Suitability to meet basic functional requirement of the end user (10 marks) • Attention to detail and explanation of the features (10 Marks) • Uniqueness of the design solution (10 Marks) • Appropriateness of the three-dimensional form and visual graphics (10 Marks) • Quality of presentation (10 Marks) Note: • Make pencil sketches only • Do not use colours",
+   "image": "questions/uceed2026/partb2.webp",
+   "options": [],
+   "marks": 50,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  }
+ ],
+ "part_b": {
+  "marks": 100,
+  "duration_min": 60
+ }
+}

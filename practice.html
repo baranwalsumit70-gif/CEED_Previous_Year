@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice · CEED &amp; UCEED previous-year papers</title>
+<meta name="description" content="Practise UCEED 2015 to 2026 question by question with the official answer keys. No login, with or without a timer.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/exam.css">
+<link rel="stylesheet" href="assets/practice.css">
+<script src="assets/config.js"></script>
+</head>
+<body>
+<script src="assets/credit.js"></script>
+<div id="app"><div class="loading"><span class="spinner"></span><p>Loading…</p></div></div>
+<noscript><p style="padding:20px">Please turn on JavaScript to practise.</p></noscript>
+<script>
+  // If the page script itself cannot load or crashes while starting, say so instead of spinning for ever.
+  window.appFailed = function (why) {
+    if (window.appStarted) return;
+    var box = document.createElement('div');
+    box.className = 'card load-error';
+    box.setAttribute('role', 'alert');
+    box.innerHTML = '<h2>This page could not start</h2><p></p><button class="btn btn-primary" onclick="location.reload()">Try again</button>';
+    box.querySelector('p').textContent = why;
+    var app = document.getElementById('app');
+    app.innerHTML = '';
+    app.appendChild(box);
+  };
+  if (location.protocol === 'file:') appFailed('The page was opened as a file. Browsers block data files that way. In the site folder run "python -m http.server 8000" and open http://localhost:8000/practice.html');
+  setTimeout(function () { appFailed('assets/practice.js did not start within 10 seconds. Check your connection.'); }, 10000);
+</script>
+<script type="module" src="assets/practice.js" onerror="appFailed('assets/practice.js (or a file it imports) could not be loaded.')"></script>
+</body>
+</html>

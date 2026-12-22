@@ -1,0 +1,1018 @@
+{
+ "exam": "UCEED",
+ "year": 2024,
+ "title": "UCEED 2024 (Part A)",
+ "duration_min": 120,
+ "total_marks": 200,
+ "scheme_source": "Official UCEED 2024 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section 1: Numerical Answer Type (NAT)",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section 2: Multiple Select Questions (MSQ)",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section 3: Multiple Choice Questions (MCQ)",
+   "type": "MCQ"
+  },
+  {
+   "id": "s4",
+   "name": "Part B: Drawing (not auto-scored)",
+   "type": "SUBJECTIVE"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the maximum number of complete circles that will be seen, if the strips given below are re-arranged without rotating?",
+   "image": "questions/uceed2024/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the total number of triangles in the figure given below?",
+   "image": "questions/uceed2024/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Given below are ten pieces of a puzzle. When arranged correctly they form a four-digit number. What is the number formed after the correct arrangement?",
+   "image": "questions/uceed2024/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A perspective view of a solid is shown below. The solid is symmetrical, and hidden surfaces such as the base are flat. What is the total number of surfaces in the solid?",
+   "image": "questions/uceed2024/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A perspective view of a solid object is shown on the left. The object is cut simultaneously along THREE perpendicular planes as shown on the right. How many surfaces will the resulting pieces have in total (i.e. sum of the surfaces of all pieces)?",
+   "image": "questions/uceed2024/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many matching pairs of shoes (both left and right shoe) are present in the image below?",
+   "image": "questions/uceed2024/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A typical football is made by stitching together 12 pentagons and 20 hexagons. How many vertices (junctions) are there in such a football?",
+   "image": "questions/uceed2024/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A vehicle with a wheel arrangement is shown in Figure (i). This vehicle is travelling along a circular path as shown in Figure (ii). The wheels do not change their orientation while moving along the circular path. Figure (iii) shows the location of the centres of the wheels. The distance between the centres of Wheel-3 and Wheel-2 is 170 cm, and the distance between the centres of Wheel-1 and Wheel-2 is 180 cm. The radius of the circular path followed by Wheel-2 is 525 cm. What is the radius of the path followed by Wheel-1 in cm?",
+   "image": "questions/uceed2024/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below is an image of a circle and six equilateral triangles. The circumference of the circle is 18.85 cm. What is the area of ONE equilateral triangle in cm2? Assume √3 = 1.732 and π = 3.14.",
+   "image": "questions/uceed2024/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A wooden block of dimension 10cm x 20cm x 30cm is cut into equal sized planks. The cut planks are stacked one above the other to achieve a total height of 100cm exactly. If the minimum number of planks are cut to achieve this height, then what is the volume of each plank in cm3?",
+   "image": "questions/uceed2024/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below are two stacked paper cups and a box with their dimensions. If stacking is allowed, then what is the maximum number of cups that can be stored in the box without deforming the cups?",
+   "image": "questions/uceed2024/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below is a configuration of FOUR solid spheres each of radius 40cm that are placed on four corners of a regular tetrahedron with side 120cm. The centres of the spheres coincide with the corners of the tetrahedron. What is the radius (in cm) of the largest sphere that can be accommodated within the tetrahedron?",
+   "image": "questions/uceed2024/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Section P shows three views of a regular dice. TEN of such regular dice are stacked on an opaque table as shown in Section Q (two views of the same arrangement). What is the maximum sum that can be achieved adding the numbers on the visible surfaces from all angles?",
+   "image": "questions/uceed2024/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What are the minimum number of tile pieces (shown on the right) that are required to create a path from tile A to tile B, such that ALL the following conditions are met:  All tiles are to be used at least once.  Tiles cannot overlap.  The path on a tile must be connected to another path of a tile.  The same type of tile cannot be used one-after-the other in a sequence.  Rotation of the tiles is not allowed.  Exclude tile A and tile B from the count.",
+   "image": "questions/uceed2024/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which option(s) contain(s) stars that are NOT found in the image below?",
+   "image": "questions/uceed2024/q15.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Alphabets A to Z are arranged starting at 6’o clock, and three alphabets with their respective positions are shown in the image given below. Which of the following combinations is/are correct? A. GOA= 3’o clock+ 3’o clock+ 6’o clock B. SKY= 9’o clock+ 9’o clock+ 6’o clock C. FLY= 3’o clock+ 6’o clock+ 9’o clock D. BYE= 9’o clock+ 6’o clock+ 3’o clock",
+   "image": "questions/uceed2024/q16.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which option(s) contain(s) the exact fragments of the image shown on the left?",
+   "image": "questions/uceed2024/q17.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below are the vertical cross-sections of handpumps. Which of the following options depict(s) the correct working principle?",
+   "image": "questions/uceed2024/q18.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options will collapse completely?",
+   "image": "questions/uceed2024/q19.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Two views of a solid object are shown on the left. Which of the following options is/are the view(s) of the same object?",
+   "image": "questions/uceed2024/q20.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options is/are correct according to pigment colour theory?",
+   "image": "questions/uceed2024/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Four spheres start revolving clockwise in concentric circles from their initial positions as shown below. Yellow travels at 2m/sec, green at 4m/sec, red at 2m/sec and blue at 4m/sec. Which of the following statement(s) is/are TRUE? A. Yellow and green never cross (overtake) each other B. Red and blue takes the same time to complete one revolution C. Yellow takes less time than green to complete one revolution D. Blue and red will cross each other twice after the first 3 complete revolutions of blue",
+   "image": "questions/uceed2024/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is a cross-section of two different trees of same species and age but found in different locations. Based on the image, which of the statement(s) is/are TRUE. A. Growth of the tree X is more consistent than tree Y B. Growth of the tree X is healthier than tree Y C. Climatic conditions could be the reason for the uneven ring structures in tree Y D. Growth of the tree Y is healthier than tree X",
+   "image": "questions/uceed2024/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Given on the left is the unwrapped surface of a hollow sphere that was intersected by a smaller solid sphere. Which of the options would result in this unwrapped surface?",
+   "image": "questions/uceed2024/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Six concentric white rings, each of equal thickness but having different diameters, are positioned on different planes in space. A one-point perspective view of the rings is shown below. Based on this view, which of the option(s) is/are TRUE? A. Rings 6 and 3 are closer to the viewer compared to ring 5 B. Rings 2 and 4 are at equal distance from the viewer C. Ring 1 is the nearest to the viewer D. Ring 5 is the farthest from the viewer",
+   "image": "questions/uceed2024/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options can be created by the stamp shown on the left?",
+   "image": "questions/uceed2024/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Tile X was used to create a pattern which is seamless (without gaps) when arranged as shown in Y. Which tile(s) from the options will create a seamless pattern?",
+   "image": "questions/uceed2024/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following relationship(s) is/are represented by the Venn diagram? A. Beverages, Tea, Milk B. Men, Designers, Teachers C. Mammals, Cats, Animals D. Singers, Performers, Actors",
+   "image": "questions/uceed2024/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is a portion of a continuous strip. Which of the option(s) is/are part of this strip?",
+   "image": "questions/uceed2024/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If the image on the left is flipped horizontally (about Y-axis), and then rotated 180 degrees, what will be the resulting image?",
+   "image": "questions/uceed2024/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option represents the key frames of the animation shown below?",
+   "image": "questions/uceed2024/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2024/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which collection when arranged correctly will result in the silhouette of the pen shown below?",
+   "image": "questions/uceed2024/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option from the right will replace the circles labelled 1, 2 and 3 in the image on the left?",
+   "image": "questions/uceed2024/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option is the basic building block for the pattern made on the left?",
+   "image": "questions/uceed2024/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option represents the data in the pie-chart?",
+   "image": "questions/uceed2024/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shutter speed is one of the parameters by which exposure of the image can be controlled. How does shutter speed control exposure? A. By increasing the size of the opening through which light enters the camera. B. By increasing sensitivity of the image sensor. C. By increasing the time for light to enter the camera. D. By increasing the number of pixels in the image.",
+   "image": "questions/uceed2024/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Given below is a folded sheet of paper with green colour on one side and red colour on the other side. Dotted lines represent the fold lines. Which option shows the correct fold lines when this sheet is unfolded?",
+   "image": "questions/uceed2024/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An animated character speaking a sentence in English is given below. Which sentence is the character saying? A. I love UCEED! B. Today is my day! C. Oh! Hurry up! D. God, help me!",
+   "image": "questions/uceed2024/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A cube, a triangular prism and a square pyramid of equal height are resting on a surface along a straight line, arranged in a random order. If the source of light is fixed and the light rays are parallel, which of the option shows the shadows correctly in top view?",
+   "image": "questions/uceed2024/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A ball with a thin elastic rod moves from left to right as shown below. Which option represents the movement of the rod?",
+   "image": "questions/uceed2024/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2024/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2024/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2024/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A printed code word (in capital letters) has been shredded into strips and the strips are jumbled. Identify the code word. A. AEFITFHLEA B. AEFHIFTLEA C. AFEHITFELA D. AFEIHFTELA",
+   "image": "questions/uceed2024/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2024/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Construction materials are to be moved using the trolleys in the options. Assume friction is negligible. Which trolley requires the least amount of effort?",
+   "image": "questions/uceed2024/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A cyclist was peddling a geared cycle on an upward inclined road and decided to stop on the incline. Which option can be used to stop the bicycle on the incline only using force on foot pedals?",
+   "image": "questions/uceed2024/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option represents the solid shown below? C",
+   "image": "questions/uceed2024/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Two views of a cube are shown on the left. Which option represents the unwrapped cube on the left?",
+   "image": "questions/uceed2024/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "During a long-distance sea voyage, without the Captain realising, steering of the ship started malfunctioning in the following manner. When the Captain was trying to turn the ship 60 degrees to the left, ship was turning 30 degrees to the right. When the Captain was trying to turn the ship 90 degrees to the left, ship was turning 90 degrees to the right. When the Captain was trying to turn the ship 45 degrees to the right, ship was turning 30 degrees to the left. When the Captain was trying to turn the ship 90 degrees to the right, ship was turning 45 degrees to the left. Before the malfunction, ship was going in North-East direction. After the malfunction started, without realising the problem, the Captain tried to turn 90 degrees to the left, then 90 degrees to the right, then 45 degrees to the right and finally 60 degrees to the left. Find the current direction of the ship. A. NORTH EAST B. EAST C. WEST D. NORTH WEST",
+   "image": "questions/uceed2024/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A hollow paper cone is cut by a spiral blade. The blade, the cone, the position of the cone and blade, and the line along which it gets cut are shown below. The surface of the cone is then unwrapped on a flat surface. Which option shows the unwrapped surface?",
+   "image": "questions/uceed2024/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Two rotating discs are placed on top of each other that are pivoted at the centre. The disc in front has two cut-outs, and the disc in the back has a line pattern. Both discs can rotate in any direction. Shown below are the four positions at which different parts of the line pattern are visible. Which option represents the line pattern on the back disc?",
+   "image": "questions/uceed2024/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option has the same visual grammar of the letters on the left?",
+   "image": "questions/uceed2024/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An irregular piece of paper is folded and cut as shown below. Which option shows the correct cuts when the paper is unfolded?",
+   "image": "questions/uceed2024/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2024/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is the crawling sequence of a worm in eleven frames. Which option represents the missing frames?",
+   "image": "questions/uceed2024/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b1",
+   "number": 58,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "Drawing [50 Marks] On a Sunday morning, 5-year-old Geet, her grandmother and father are cleaning their old garage. It is a big garage with large open windows near the ceiling. It has an old bicycle, a football and other objects. The father is cleaning the cobwebs. The grandmother while cleaning, finds her old guitar which she used to play during her college days. She gets excited and starts playing it as Geet starts dancing around. The garage also has a lot of old memories of Geet’s sporty grandmother and her studious father. Geet’s school friend stands at the door of the garage watching this whole scene. Draw this scenario from the friend’s point of view. Note:  Use only pencil  Do not use colours Evaluation Criteria:  Perspective  Proportion  Composition  Observation  Imagination  Quality of sketch  Attention to detail",
+   "image": "questions/uceed2024/partb1.webp",
+   "options": [],
+   "marks": 50,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b2",
+   "number": 59,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "Design Aptitude [50 Marks] A six-year old girl is going to school for the first time. She needs to carry a lunch box in her school bag. Her lunch can contain typical Indian food items (both dry as well as liquid food items, such as Roti, Rice, Dosa, Dal, Sambar, etc.). Design a lunch box for her, considering her needs. Sketch your design, and visually explain the features of your design along with clear labels. Note:  Use only pencil. Do not use colours.  Explain your design only through visuals and short labels.  Do not write separate explanations. Evaluation Criteria:  Appropriateness of three-dimensional form and visual graphics  Provisions for fulfilling functional requirements  Considerations for product usability by the user  Attention to detail and explanation of features through visuals only  Clarity of the sketch and quality of presentation, and uniqueness of design.",
+   "image": "questions/uceed2024/partb2.webp",
+   "options": [],
+   "marks": 50,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  }
+ ],
+ "part_b": {
+  "marks": 100,
+  "duration_min": 60
+ }
+}

@@ -14,7 +14,8 @@ let R = null;
   renderHeader({ active: IS_ADMIN ? 'admin' : 'my', admin: IS_ADMIN || Boolean(getAdminPass()) });
   const fail = (msg, link = el('a', { class: 'btn', href: 'index.html#my' }, 'Back to my tests')) => {
     $('#result').innerHTML = '';
-    $('#result').append(el('div', { class: 'card empty' }, msg, el('div', { style: { marginTop: '14px' } }, link)));
+    $('#result').append(el('div', { class: 'card empty', role: 'alert' }, msg, el('div', { class: 'row', style: { marginTop: '14px', justifyContent: 'center' } },
+      el('button', { class: 'btn', type: 'button', onclick: () => location.reload() }, 'Try again'), link)));
   };
   if (!TOKEN && !ADMIN_ATTEMPT) return fail('This result link is incomplete. Open your result from "My results" on the home page.');
   if (IS_ADMIN && !getAdminPass()) return fail('Please unlock the admin page first.', el('a', { class: 'btn btn-primary', href: 'admin.html' }, 'Open admin'));
