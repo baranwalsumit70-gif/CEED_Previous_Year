@@ -1,0 +1,1457 @@
+{
+ "exam": "UCEED",
+ "year": 2018,
+ "title": "UCEED 2018 (full paper)",
+ "duration_min": 180,
+ "total_marks": 300,
+ "scheme_source": "Official UCEED 2018 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section A: Numerical Answer Type",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section B: Multiple Select Questions",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section C: Multiple Choice Questions",
+   "type": "MCQ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many different types of characters appear in the figure given below?",
+   "image": "questions/uceed2018/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Given below is a series of numbers. Which number will replace the question mark? 101, 103, 107, 109, ?, 127, 131, 137, 139, 149, 151, 157, 163",
+   "image": "questions/uceed2018/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many lines are there in the image given below?",
+   "image": "questions/uceed2018/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many configurations of blocks appear only once in the figure given below?",
+   "image": "questions/uceed2018/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the number of fonts used in the words given below?",
+   "image": "questions/uceed2018/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the maximum number of whole cuboids of length = 2 cm, breadth = 1 cm and height = 1 cm that can be packed into a larger cuboid of length = 3 cm, breadth = 3 cm and height = 11 cm?",
+   "image": "questions/uceed2018/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Prof. Paittiyam, in an attempt to create the world’s most delicious dish, managed to merge a cylindrical Idli (diameter = 17 cm, height = 6 cm) with a torus shaped medu wada (inner hole diameter = 2 cm, outer diameter = 16 cm, and tube diameter i.e height of torus = 7 cm) such that the medu wada is parallel to the base of the Idli and the centeroids of the two solids coincide. How many surfaces does the resulting solid contain?",
+   "image": "questions/uceed2018/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the maximum number of equilateral triangles (side 3 cm) that can be placed in a square of side 6.8 cm without overlapping each other?",
+   "image": "questions/uceed2018/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many triangles are there in the figure shown below?",
+   "image": "questions/uceed2018/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Count the number of stacked triangular pieces in the image shown below.",
+   "image": "questions/uceed2018/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below is a combination of fixed pulleys. If the triangular load moves down, how many pulleys will rotate in the same direction as the smallest pulley (including itself)? The overlapping paths do not interfere with each other.",
+   "image": "questions/uceed2018/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The current time is 10 minutes past 3 in the afternoon. What will the angle be between the hour hand and the minute hand of the clock, 4 hours and 40 minutes from now?",
+   "image": "questions/uceed2018/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The word ‘Ape’ is an anagram of ‘Pea’. How many of the following words are anagrams of animals? Glow, flow, loin, sit, balm, bare, god, lane, act, tab, bit, tar, reef",
+   "image": "questions/uceed2018/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Privacy of a space depends on the level of closure it has from its surroundings i.e. the difficulty of accessing that space from outside the house. The figure below shows the plans of four houses at a village street junction. Which is the most private room amongst all the rooms across all the houses?",
+   "image": "questions/uceed2018/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s1",
+   "type": "NAT",
+   "text": "",
+   "image": "questions/uceed2018/q15.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown in the figure is a pyramid with a square base, formed by vertices EFGH and a top vertex I. The diagonally opposite vertices, EG and FH are connected to form the vertex J at their intersection. The vertices I and J are also connected as shown. How many triangles are formed by all these vertices?",
+   "image": "questions/uceed2018/q16.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The length and breadth of the white rectangle are 6 and 4 respectively. The proportions of the outer black, middle red and inner white rectangles are the same. What is the length of the hypotenuse of triangle ABC?",
+   "image": "questions/uceed2018/q17.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Meethapur works on a barter system. Each person there loves different sweets. Mukund is willing to exchange 2 toffees for a lollypop and 3 ice creams for a toffee. Ranjana is willing to exchange one ice cream for 2 lollypops and 3 toffees for a lollypop. Mukund and Ranjana don’t know each other, but both of them know Sita who loves toffees. Sita has one lollypop. She can meet Ranjana and Mukund only once (not necessarily in that order). What is the maximum number of toffees that Sita can get?",
+   "image": "questions/uceed2018/q18.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Atul has nine cats that always fight with each other. He puts all of them into a square box. What is the least number of square partitions he must use to keep all the cats separated from each other? You may use any size of square partitions.",
+   "image": "questions/uceed2018/q19.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many differences are there in the two images shown below?",
+   "image": "questions/uceed2018/q20.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "On the left is a photograph. Which option(s) is/are part(s) of that photograph?",
+   "image": "questions/uceed2018/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "If spaces and special characters are ignored in the following text, which country/countries is/are hidden in the text shown below? I think the earth’s ecosystem will collapse very soon. Natural resources have been exploited for far too long at the cost of the wellbeing of humankind, I am afraid. I don’t want to stir another controversy but I ardently feel that the time has come for us to take urgent actions to save our planet from manmade disasters. A. Ghana B. India C. Peru D. Iran",
+   "image": "questions/uceed2018/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The CBI is investigating a dangerous gang of three criminals. The criminals are Donga, Tirudan and Daaku. The investigation team consists of Pradyuman, Daya, Fredricks, Salunkhe, Tarika and Purvi. Each criminal is to be investigated by exactly two investigators, and each investigator investigates exactly one criminal. The investigation is to be conducted subject to the following constraints: Pradyuman and Daya do not investigate the same criminal. Fredricks and Salunkhe investigate the same criminal. If Fredricks investigates Tirudan, then Tarika must investigate Daaku. Given these constrains, which of the following could be the acceptable assignment(s) of investigators to potential criminals? A. Fredricks & Salunkhe investigate Tirudan, Pradyuman & Daya investigate Donga and Tarika & Purvi investigate Daaku B. Fredricks & Salunkhe investigate Donga, Tarika & Pradyuman investigate Tirudan and Daya & Purvi investigate Daaku C. Tarika & Purvi investigate Donga, Fredricks & Pradyuman investigate Tirudan and Salunkhe & Daya investigate Daaku D. Daya & Purvi investigate Tirudan, Tarika & Pradyuman investigate Daaku and Fredricks & Salunkhe investigate Donga",
+   "image": "questions/uceed2018/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "If, 9 + 8 means 9 is the child of 8, and 7 * 6 means that 6 is the wife of 7, then which of the following statements can be derived from 2 + 3 * 1 + 4 * 5? A. 2 is the grandchild of 4 B. 1 is the daughter of 5 C. 5 is the grandfather of 3 D. 1 is the mother of 2",
+   "image": "questions/uceed2018/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "30 circles are given below, with a set of rules: 1. The bigger the circle, the farther away it is from us. 2. The thinner the line of the circle, the closer it is to us. 3. The red circles are farther away from us as compared to the blue circles. Which of the options given below is/are TRUE? A) Circle 25 is the closest to us B) Circle 25 is farthest from us C) Circle 24 is closer to us than circle 14 D) Circle 6 is closer to us than circle 8",
+   "image": "questions/uceed2018/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which concept does this image by Escher illustrate? A. Tessellation B. Figure and Ground C. Mise en Scene D. Collage",
+   "image": "questions/uceed2018/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Read the passage given below, written by Nick Hughes: “We tend to treat power as though it is intrinsically valuable. We seek it out and covet it, quite irrespective of how we might wield it and what it might get us. One need only look at the history of totalitarian politics to recognise this tendency in its most grotesque form. But power isn’t intrinsically valuable, it’s only instrumentally valuable – valuable as a means to an end. And whether or not they are objectively valuable, the ends that matter to us, the things that we care about most – our relationships, our projects and goals, our shared experiences, social justice, the pursuit of knowledge, the creation and appreciation of art, music and literature, and the future and fate of ours and other species – do not depend to any considerable extent on our having control over a vast but largely irrelevant Universe. We might be distinctly lacking in power from the cosmic perspective, and so, in a sense, insignificant. But having such power and such significance wouldn’t make much of a difference anyway. To lament its lack and respond with despair and nihilism is merely a form of narcissism. Most of what matters to us is right here on Earth.” Which of the statements is/are TRUE of the paragraph above: A. The author argues that intrinsic value is distinct from instrumental value and that power possesses the latter of the two. B. “Humans and our significance in the universe”, is one of the themes discussed in the passage. C. The philosophies of nihilism and narcissism are suggested as remedies by the author. D. The author suggests that we look at the history of totalitarian politics to recognise that we shun power in the most grotesque form.",
+   "image": "questions/uceed2018/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which option(s) is/are simple rotations of the figure given below?",
+   "image": "questions/uceed2018/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Read the statements below: All female and male natives in their country are strong. Some men in their country are migrants. All migrants in their country are not strong. Not all migrants are women. Based on the above, which conclusion(s) stated in the options is/are valid? A. Some women in their country are strong. B. Some migrants in their country are men. C. Some people in their country are not strong. D. All strong people in their country are women.",
+   "image": "questions/uceed2018/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following words are similar in meaning? A. Scribble B. Doodle C. Nibble D. Feeble",
+   "image": "questions/uceed2018/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following words is/are similar in meaning to ‘Centre’? A. Heart B. Core C. Nucleus D. Nub",
+   "image": "questions/uceed2018/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Consider this poem: Now, marriages happen in halls They used to happen at home Honeymoon too Before they wandered into halls Stage. Actors. Audiences from afar. Receptions never really took place Yet they would go on for days. Now, receptions include Those who don’t really figure. Show face, shove envelope (gifts not accepted) Grin for the camera. Get out. Not all that bad. Quick and efficient. No one really cares. Which mood(s) does the poem evoke? A. Cynicism B. Nostalgia C. Happiness D. Lust",
+   "image": "questions/uceed2018/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Goethe said, “Doubt grows with knowledge”. From this perspective, who would a knowledgeable person be? A. One for whom doubt does not grow with knowledge B. One who has no doubt C. One who has doubt D. One whose doubt grows with knowledge",
+   "image": "questions/uceed2018/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Theory is already existing knowledge and Practice is knowledge that comes by ‘doing’. Based on this statement which of the following is/are TRUE? A. Theory precedes Practice. B. Practice is knowledge in action. C. Knowledge without ‘doing’ is Theory. D. Theory and Practice are one and the same.",
+   "image": "questions/uceed2018/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following quotes celebrate(s) technology? A. “Did that search engine really know what you want, or are you playing along, lowering your standards to make it seem clever?” B. “ I fear that we are beginning to design ourselves to suit digital models of us, and I worry about a leaching (leakage) of empathy and humanity in the process” C. “The approach to digital culture I abhor would indeed turn all the world’s book into one book”. D. “What a computer is to me is the most remarkable tool that we can ever come up with. It’s the equivalent of a bicycle for our minds”.",
+   "image": "questions/uceed2018/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Consider the drip irrigation system in villages on hilly terrain. Which of the following statements is/are correct? A. Bamboo pipes can be used to divert perennial springs on the hilltops to the lower reaches by gravity. B. If the bamboo pipes have to cross a road they can be taken above the land. C. This irrigation system is useful for the places with high ground water level. D. The bamboo pipes could be replaced with PVC pipes.",
+   "image": "questions/uceed2018/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Six pacmen have joined hands to take revenge from an evil ghost. They are standing around in a circlular formation. Lo and behold, a white star full of pure light emerges in the centre. In complete disbelief, the pacmen are mesmerized. Which of the gestalt laws of perception explain(s) the appearance of the star in the centre? A. Proximity B. Continuity C. Figure and ground D. Closure",
+   "image": "questions/uceed2018/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "If the black lines represent cutting lines and dotted pink lines are folding lines, which of the options correctly represent(s) the opened up surfaces of the solid shown?",
+   "image": "questions/uceed2018/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following images belong(s) to Ajanta? A. H B. L C. K and M D. J and I",
+   "image": "questions/uceed2018/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Based on the paintings below, which of the following statements is/are TRUE? A. These paintings use geometric grids for their construction. B. All three painting are from Maharashtra. C. All these paintings draw upon tribal folklore. D. These paintings are wall murals.",
+   "image": "questions/uceed2018/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following is/are greenhouse gas(es)? A. Hydrogen Sulphide B. Carbon Dioxide C. Chlorine D. Methane",
+   "image": "questions/uceed2018/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options represent(s) correctly the opened up surfaces of the solid shown?",
+   "image": "questions/uceed2018/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Consider the following text by Edward Shanken: “By 2000, it had become increasingly apparent that the exclusion and ghettoization confronting the practice and criticism of new media art and the larger historiography of art and technology required an explicit suturing strategy. In ‘Art in the Information Age’ (2001) I argued that by ‘interpreting conceptual art and art-and-technology as reflections and constituents of broad cultural transformations during the information age’ categorical distinctions can be relaxed, allowing parallels to be drawn between seemingly diverse theory of systems aesthetics and the notion of software as a metaphor for art. My analysis of works by Levine, Haacke and Kosuth in ‘Software’ led to the conclusion that in the information age, ‘meaning and value are not embedded in objects, institutions or individuals so much as they are abstracted in the production, manipulation and distribution of signs and information’. Finally, I implicitly applied Burnham’s systems approach to analyse the system by which art history is written. Using Haacke and Ascott as examples, I claimed that the historicization of an artist’s work as conceptual art or art and technology ‘says less about their work than it does about the institutional mechanisms that have created and reinforced categorical distinctions...at the expense of identifying continuities between them.” Which of the statements is/are TRUE of the paragraph above? A. Historicization of an artist’s work speaks only of institutional mechanisms that create and define categories. B. Categorical distinctions do not allow parallels to be drawn between seemingly diverse practices. C. If software is a metaphor for art, meaning and value are more in the making and distribution of signs and information. D. Conceptual art cannot be interpreted as reflections of broad cultural transformations.",
+   "image": "questions/uceed2018/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The following diagram shows the distribution of population in an apartment building as per the profession of its residents. Which of the following is/are correct? A. Doctors and businessmen combined is less than half of the total residents. B. About 1/3 of the population is engineers. C. Engineers and designers combined is about 60% of the residents. D. Doctors and businessmen combined is more than half of the total residents.",
+   "image": "questions/uceed2018/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In which of the following applications is a convex lens used? A. Peepholes B. Magnifying glass C. Microscope D. Car headlight",
+   "image": "questions/uceed2018/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Who is the woman in this painting by Raja Ravi Varma? A. Shakuntala B. Lakshmi C. Saraswati D. Damayanti",
+   "image": "questions/uceed2018/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option arranges the states in an ascending order in terms of area? A. Gujarat, Kerala, Uttar Pradesh, Rajasthan B. Gujarat, Kerala, Rajasthan, Uttar Pradesh C. Kerala, Gujarat, Uttar Pradesh, Rajasthan D. Kerala, Gujarat, Rajasthan, Uttar Pradesh",
+   "image": "questions/uceed2018/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a map of a city with names of prominent localities. A man starts walking from Hampalkatte towards the west, takes the second right, second left, first left, third right, second left, and walks on straight to the end of the street. Where does he reach? A. Kandivali B. Gurugram C. Navrangpura D. Hoskote",
+   "image": "questions/uceed2018/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The door height of entrance of an Indian Public Hall is to be finalised. Which of the following should be considered to decide the height of the door frame? A. The height of tallest 5 percent of Indian male population. B. The height of tallest 50 percent of Indian female population. C. The average height of tallest 95 percent of Indian male and female population. D. The height of tallest 95 percent of Indian male child population.",
+   "image": "questions/uceed2018/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Two different views of a sphere are shown below. Select the correct digital image that is mapped on the sphere.",
+   "image": "questions/uceed2018/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of these is an example of traditional embroidery from Punjab?",
+   "image": "questions/uceed2018/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Given below is a sequence of drawings from the animation of a cricket batsman performing a pull shot, with one missing drawing represented by a question mark. Which option would best replace the question mark?",
+   "image": "questions/uceed2018/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2018/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a flower. Which is the leaf of the plant to which the flower belongs? 55 The word shown below s a specific font. From the options choose the letter that belongs to the same font.",
+   "image": "questions/uceed2018/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2018/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2018/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If the following operations were performed in the given sequence on the figure shown in the box, what would the resultant figure be? i. Rotate the figure clockwise by 90 degrees. ii. Flip along the vertical axis passing through its centre. iii. Flip along the horizontal axis passing through its centre.",
+   "image": "questions/uceed2018/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q58",
+   "number": 58,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "In the left column are names of some National Parks. In the right column are the names of the states in which they are located. Which option contains all correct pairs? A. Jim Corbett-Assam; Ranthambore-Rajasthan; Kaziranga-Madhya Pradesh; Kanha- Uttarakhand B. Jim Corbett-Uttarakhand; Ranthambore-Madhya Pradesh; Kaziranga-Assam; Kanha- Rajasthan C. Jim Corbett-Assam; Ranthambore-Rajasthan; Kaziranga-Uttarakhand; Kanha-Madhya Pradesh D. Jim Corbett-Uttarakhand; Ranthambore-Rajasthan; Kaziranga-Assam; Kanha-Madhya Pradesh",
+   "image": "questions/uceed2018/q58.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q59",
+   "number": 59,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Figure 1 is unfolded into Figure 2 and individual letters are written on each face. Which option is the correct representation when it is folded back?",
+   "image": "questions/uceed2018/q59.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q60",
+   "number": 60,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The image below shows four different dance forms. Which states do these dance forms belong to? A. 1-Kerala; 2-Orissa; 3-Andhra Pradesh; 4-Assam B. 1-Kerala; 2-Kerala; 3-Andhra Pradesh; 4-Orissa C. 1-Kerala; 2-Andhra Pradesh; 3-Kerala; 4-Assam D. 1-Orissa; 2-Assam; 3-Kerala; 4-Andhra Pradesh",
+   "image": "questions/uceed2018/q60.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q61",
+   "number": 61,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A paper is folded in the sequence shown in the image below. Blue patches are the areas that are cut out. What would the resultant figure be when the paper is unfolded?",
+   "image": "questions/uceed2018/q61.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q62",
+   "number": 62,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If the heptagon with the triangle is mirrored along the common edge (depicted by a dotted line) between two consecutive shapes, what would the resultant figure be?",
+   "image": "questions/uceed2018/q62.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q63",
+   "number": 63,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following compositions is possible by rearranging pieces of Tangram puzzle (Sample given on the left)? Rotation of the pieces is allowed but flipping and scaling are not allowed. A) A B) B C) C D) D",
+   "image": "questions/uceed2018/q63.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q64",
+   "number": 64,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Consider the poem below: Drip drip Drip Drip Dripdripdripdrip Painters far away Fishermen in oceans of colour Who or what from the options, drip? A. Painters B. Fishermen C. Oceans D. Beaches",
+   "image": "questions/uceed2018/q64.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q65",
+   "number": 65,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following crawl on a surface? A. Helicopters B. Words C. Fruits D. Satellites",
+   "image": "questions/uceed2018/q65.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q66",
+   "number": 66,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Read the following lines from a poem: Lad Bazaar gallis. Thin and crooked. On the prime prized precincts Sat sleeves rolled Ali Sipping sweet suleimani Props ready, goods ready Theatre of give and take What profession could be attributed to Ali? A. Shopkeeper B. Teacher C. Pilot D. Traffic police",
+   "image": "questions/uceed2018/q66.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q67",
+   "number": 67,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Read the following lines and answer the question given below: Pleading farts and ponderous burps Upset the silence of dignified insides, Sounds of occupation and exile. What makes up dignified insides? A. Stomach B. Country C. Silence D. Circus",
+   "image": "questions/uceed2018/q67.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q68",
+   "number": 68,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The hour hand of a particular clock moves at half the speed, and the minute hand at 6 times the speed of a regular clock. If this strange clock matches time with the regular clock at 12 noon, what is the actual time when the strange clock next looks as shown below? A. 8.45 B. 9.05 C. 8.05 D. 10.15",
+   "image": "questions/uceed2018/q68.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q69",
+   "number": 69,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Count the number of people with a moustache in the picture below: A. 12 B. 16 C. 18 D. 22",
+   "image": "questions/uceed2018/q69.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q70",
+   "number": 70,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following is the correct logo of Apple Computers?",
+   "image": "questions/uceed2018/q70.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q71",
+   "number": 71,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What does a camera use to form an image? A. Convex lens B. Concave lens C. Both Convex and Concave lens D. Plano Concave lens",
+   "image": "questions/uceed2018/q71.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q72",
+   "number": 72,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The picture shows a man holding a traditional product in his hands. What is it used for? A. Separate rice from husk B. Catch fish in shallow water C. Separate tea leaves from dust and foreign particles D. Separate gravel from sand",
+   "image": "questions/uceed2018/q72.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q73",
+   "number": 73,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options closely match the Avatars with their associations? A. P-1, Q-2, R-4, S-3, T-5 B. P-4, Q-5, R-1, S-3, T-2 C. P-4, Q-5, R-2, S-1, T-3 D. P-1, Q-3, R-4, S-2, T-5",
+   "image": "questions/uceed2018/q73.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q74",
+   "number": 74,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options correctly match the paintings with corresponding art movements? 1.Expressionism 2.Realism 3.Pop Art 4.Pointilism 5.Op Art 6.Surrealism A. 1 – I; 2 – H; 3 – K; 4 – J; 5 – L; 6 - M B. 1 – J; 2 – K; 3 – M; 4 – I; 5 – H; 6 - L C. 1 – L; 2 – J; 3 – I; 4 – K; 5 – M; 6 - H D. 1 – H; 2 – K; 3 – M; 4 – I; 5 – L; 6 - J",
+   "image": "questions/uceed2018/q74.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q75",
+   "number": 75,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "If the following self portraits by Picasso are arranged in chronological order starting with the earliest painting, which one of these options is correct? A. B, C, A, D B. A, D, B, C C. C, B, D, A D. D, B, A, C",
+   "image": "questions/uceed2018/q75.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q76",
+   "number": 76,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Where is this famous painting from? A. Korea B. China C. Japan D. Indonesia",
+   "image": "questions/uceed2018/q76.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q77",
+   "number": 77,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Two men start at the same point, walk in opposite directions for 4 meters, turn left and walk another 3 meters. What is the distance between them? A. 6 meters B. 8 meters C. 10 meters D. 12 meters",
+   "image": "questions/uceed2018/q77.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q78",
+   "number": 78,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which is the appropriate option that can replace the question mark to complete the series?",
+   "image": "questions/uceed2018/q78.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q79",
+   "number": 79,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which is the appropriate option that can replace the question mark to complete the series?",
+   "image": "questions/uceed2018/q79.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q80",
+   "number": 80,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following options is related to the phrase ‘Easy to understand’? A. Functionality B. Usability C. Durability D. Aesthetics",
+   "image": "questions/uceed2018/q80.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q81",
+   "number": 81,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following options helps in establishing interchangeability of products? A. Standardization B. Stylization C. Diversification D. All of the above",
+   "image": "questions/uceed2018/q81.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q82",
+   "number": 82,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The figure shows a solid formed by the union of two solids. The first is an elliptic cylinder (cylinder with an elliptical cross-section) of shorter width 4 inches, larger width 5 inches, and height of 11 inches, and the second is a cuboid of 8 inches x 5 inches x 6 inches. The centre of the extruded ellipse is aligned with the edge of the cuboid as shown in the figure. If the resultant solid is cut by a plane (shown by the red dotted line), what will be the cross section of the resulting face as viewed from an angle perpendicular to the face?",
+   "image": "questions/uceed2018/q82.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q83",
+   "number": 83,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A matrix sequence is shown on the left. Which of the options given on the right can replace the matrix with question marks?",
+   "image": "questions/uceed2018/q83.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q84",
+   "number": 84,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What does “carbon footprint” refer to? A. The amount of carbon dioxide produced by a certain human activity. B. The total greenhouse gases produced by a certain human activity. C. Geographical mapping of the amount of carbon fixed from carbon dioxide by plants through photosynthesis. D. The measuring of the presence of prehistoric life based on the fossilised carbon content.",
+   "image": "questions/uceed2018/q84.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q85",
+   "number": 85,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which is the correct top view for the solid shown? **************************",
+   "image": "questions/uceed2018/q85.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 1,
+   "partial": false,
+   "explanation": ""
+  }
+ ]
+}

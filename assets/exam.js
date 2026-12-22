@@ -37,7 +37,9 @@ function showError(msg, title = 'Something went wrong') {
   body.append(el('div', { class: 'card card-pad', style: { margin: 'auto', maxWidth: '460px', textAlign: 'center', fontFamily: 'var(--font)' } },
     el('h2', { style: { marginBottom: '8px' } }, title),
     el('p', { class: 'muted', style: { marginBottom: '16px' } }, msg || 'Please try again.'),
-    el('a', { class: 'btn btn-primary', href: 'index.html#papers' }, 'Go to the tests')));
+    el('div', { class: 'row', style: { justifyContent: 'center' } },
+      el('button', { class: 'btn btn-primary', type: 'button', onclick: () => location.reload() }, 'Try again'),
+      el('a', { class: 'btn', href: 'index.html#papers' }, 'Go to the tests'))));
 }
 
 function requestFs() {
@@ -409,11 +411,15 @@ function renderExam() {
   UI.scroll = el('div', { class: 'x-qscroll', id: 'qscroll' },
     el('div', { class: 'x-qcontent' }, el('div', { class: 'x-qcol' }, UI.qtext, UI.imgWrap), UI.answer));
   UI.downBtn = el('button', { class: 'round-btn', type: 'button', title: 'Scroll down', 'aria-label': 'Scroll to the answer area', onclick: toggleScroll }, '↓');
-  UI.img.addEventListener('load', () => UI.imgLoader.classList.add('hidden'));
-  UI.img.addEventListener('error', () => {
+  UI.img.addEventListener('load', () => { clearTimeout(UI.imgTimer); UI.imgLoader.classList.add('hidden'); });
+  const imgProblem = (why) => {
+    clearTimeout(UI.imgTimer);
+    const file = String(UI.img.dataset.src || '').replace(/[?&]r=\d+$/, '');
     UI.imgLoader.innerHTML = '';
-    UI.imgLoader.append(el('span', {}, 'Could not load the question image. ', el('button', { class: 'link-btn', onclick: () => { const u = UI.img.dataset.src; UI.img.dataset.src = ''; UI.imgLoader.innerHTML = '<span class="spinner"></span>'; setImg(UI.img, `${u}${u.startsWith('db:') ? '' : (u.includes('?') ? '&' : '?') + 'r=' + Date.now()}`); } }, 'Retry')));
-  });
+    UI.imgLoader.append(el('span', { role: 'alert', style: { padding: '12px', textAlign: 'center' } }, `${file.startsWith('db:') ? 'The question image' : file} ${why} `, el('button', { class: 'link-btn', onclick: () => { const u = UI.img.dataset.src; UI.img.dataset.src = ''; UI.imgLoader.innerHTML = '<span class="spinner"></span>'; setImg(UI.img, `${u}${u.startsWith('db:') ? '' : (u.includes('?') ? '&' : '?') + 'r=' + Date.now()}`); } }, 'Retry')));
+  };
+  UI.img.addEventListener('error', () => { if (UI.img.getAttribute('src')) imgProblem(navigator.onLine === false ? 'could not be loaded because you are offline.' : 'could not be loaded: the file is missing on the website.'); });
+  UI.imgProblem = imgProblem;
   UI.img.addEventListener('click', () => openZoom(curQ()));
   UI.img.addEventListener('contextmenu', (e) => e.preventDefault());
   UI.scroll.addEventListener('scroll', () => {
@@ -540,6 +546,9 @@ function renderQuestion() {
       UI.imgLoader.classList.remove('hidden');
       UI.imgLoader.innerHTML = '<span class="spinner"></span>';
       UI.img.alt = `Question ${q.number}`;
+      // no endless spinner: say so if the image has not arrived after 10 seconds
+      clearTimeout(UI.imgTimer);
+      UI.imgTimer = setTimeout(() => UI.imgProblem('is still loading after 10 seconds. Your connection may be slow.'), 10000);
       setImg(UI.img, q.image_url);
     }
   } else UI.imgWrap.classList.add('hidden');

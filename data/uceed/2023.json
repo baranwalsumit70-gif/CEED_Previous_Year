@@ -1,0 +1,1183 @@
+{
+ "exam": "UCEED",
+ "year": 2023,
+ "title": "UCEED 2023 (Part A)",
+ "duration_min": 150,
+ "total_marks": 240,
+ "scheme_source": "Official UCEED 2023 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section 1: Numerical Answer Type (NAT)",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section 2: Multiple Select Questions (MSQ)",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section 3: Multiple Choice Questions (MCQ)",
+   "type": "MCQ"
+  },
+  {
+   "id": "s4",
+   "name": "Part B: Drawing (not auto-scored)",
+   "type": "SUBJECTIVE"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many times does the shape sequence (shown on the top) appear in the grid below? The sequence may appear top-to-bottom, bottom-to-top, left-to-right, right-to-left or at an angle.",
+   "image": "questions/uceed2023/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The bold lines correspond to four different paths P, Q, R and S. What is the length of the longest path? The length of each side of the square grids is 7 units. Use 22 7 as the value for 𝜋.",
+   "image": "questions/uceed2023/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the maximum number of stars that can be packed inside the blue colour boundary including the one that is shown in the image below? The stars can be scaled but should not overlap. At least 4 points of every star should touch the blue colour boundary.",
+   "image": "questions/uceed2023/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A dice throw can result in the numbers 2,3,5 or 6. Every 4th throw will result in 3. What is the minimum number of times the dice has to be thrown for the pawn to move from zero to reach exactly at 100?",
+   "image": "questions/uceed2023/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Count the number of human figures in the picture.",
+   "image": "questions/uceed2023/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "In the figure given below, the area of the largest regular hexagon is 720 units. What is the area of the shaded portion?",
+   "image": "questions/uceed2023/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A tetrahedron of side 18 units and a cone having base diameter of 10 units are cutting through a sphere as shown. Count the total number of surfaces in the resultant sphere.",
+   "image": "questions/uceed2023/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Tim cycled from his house to his friend John’s house and then on to his (Tim’s) school without stopping. The average speed for his entire journey was 26 km/hr. The distance from John’s house to Tim’s school is 0.3 times the distance from Tim’s house to John’s house. Tim’s speed from John’s house to Tim’s school was twice that of Tim’s speed from Tim’s house to John’s house. What was Tim’s average speed from John’s house to Tim’s school in km/hr?",
+   "image": "questions/uceed2023/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Identify the total number of differences in the images shown below.",
+   "image": "questions/uceed2023/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Count the number of cats in the given image.",
+   "image": "questions/uceed2023/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Two trains of unequal length have speeds of 60 and 50 km/hr. When they travel in opposite directions in straight line tracks, they take 9 seconds to completely cross each other. When they travel in the same direction, a person in the faster train sees the slower train for 18 seconds. For how much time (in seconds) would a person in the slower train see the faster train when the trains travel in the same direction?",
+   "image": "questions/uceed2023/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The image shows the profile of the blade which is designed to turn a wooden block, rotating about the axis PQ. Calculate the volume of the turned wooden block between P and Q. Consider the value of 𝜋 to be 22/7.",
+   "image": "questions/uceed2023/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A blue colour liquid is used completely to make a star shaped jelly using the mould shown on the right. What is the value of ‘X’ in cm? Ignore the wall thickness of the mould and consider the value of 𝜋 to be 22/7.",
+   "image": "questions/uceed2023/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "",
+   "image": "questions/uceed2023/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below are four sides of a rectangular dice. If 3 such dice are thrown together, what is the probability of getting a total sum of 4? Consider the value of the blank side to be zero.",
+   "image": "questions/uceed2023/q15.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many distinct types of characters appear in the figure given below?",
+   "image": "questions/uceed2023/q16.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Objects made out of cardboard are shown in the image below. Count the number of objects shown as open containers in this image.",
+   "image": "questions/uceed2023/q17.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A triangular pyramid with equal sides can be flipped on its edges without slipping or sliding as shown on the left. What is the minimum number of flips needed for the pyramid to reach the finishing line if the starting position is as shown on the right?",
+   "image": "questions/uceed2023/q18.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown in the top row are 4 pieces of building blocks. Which of the option(s) is/are made using all four pieces?",
+   "image": "questions/uceed2023/q19.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A printer wishes to print four colours, Crimson, Pink, Brown, and Indigo, using CMYK [Cyan, Magenta, Yellow and Key (black)] inks. The printer uses the CMYK combinations shown below (in % of each ink) to produce the colours on the right. Which combination(s) will result in the correct colour(s)?",
+   "image": "questions/uceed2023/q20.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the statement(s) is/are true? A. Jharkhand has the highest number of sportspersons but its percentage of women representation is not the highest. B. Of all the North-Eastern states, Nagaland produces the highest number of sportspersons. C. Jammu & Kashmir has low number of sportspersons but high women’s representation. D. Even though Tamil Nadu and Uttar Pradesh have the same number of sportspersons, Uttar Pradesh fares higher in women’s representation as compared to Tamil Nadu.",
+   "image": "questions/uceed2023/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The figure below shows four mechanisms made using links and hinges. If circles represent hinges, which of the option(s) will allow relative motions between the links?",
+   "image": "questions/uceed2023/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown on the left is a sheet of stickers. Identify the option(s) in which monkeys of the same species are sitting together.",
+   "image": "questions/uceed2023/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Different views of the cross section of a fish toy are shown here. The points P and Q are connected in such way that the fish tail waves. The grey colour gear and the green colour part are joined together. The rod is free to move depending on how it is connected to the green part. Which of the option(s) will work to wave the tail?",
+   "image": "questions/uceed2023/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A tourist is shooting photographs of an ancient building from four locations A, B, C and D marked by x. The tourist is using only one camera without changing its magnification. Identify the location(s) in the floor plan which will result in the given photograph.",
+   "image": "questions/uceed2023/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The options show four ways of attempting to write the word “universe” in a mix of lower-case and upper-case letters. Which of the option(s) is/are correctly read as “universe”?",
+   "image": "questions/uceed2023/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the option(s) is/are from the same font family (i.e. weight and/or width variations) of the words given below?",
+   "image": "questions/uceed2023/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the pieces could be used four times individually to form a square? The pieces can be rotated and flipped but should not be overlapped.",
+   "image": "questions/uceed2023/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is a coconut broken into two pieces. Identify the correct representation(s) of the coconut.",
+   "image": "questions/uceed2023/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is an image of solid rings of black and white patterns. A ring going inside another is called a link. Which of the statement(s) is/are TRUE. A. All rings are linked to form one continuous chain. B. One ring does not have any link. C. One ring has three links. D. Two rings have only one link.",
+   "image": "questions/uceed2023/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The options show different configurations of refill bottles of mosquito repellent, for an atypical socket shown on the left. After fitting, the red mark on the refill bottle must align with the red mark on the machine. Which of the option(s) will allow all of the liquid to be consumed?",
+   "image": "questions/uceed2023/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "With reference to the image below, which of the statement(s) is/are false? A. Ramps are good solution for standard wheel chair users to access any building with entry above ground level. B. Height along with the length of the ramp will determine if standard wheel chair users can use it without assistance. C. People on standard wheel chair will need assistance to go up and down shorter length ramps irrespective of its height. D. A shorter length of ramp is convenient for standard wheel chair users without assistance, if the height of the ramp is high.",
+   "image": "questions/uceed2023/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In which of the option(s) dust-bin lids will open?",
+   "image": "questions/uceed2023/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "On 16th July 2022, Parvathy bought 4 new pairs of socks A, B, C and D to train herself for the Marathon race on Gandhi Jayanti. She started her training next day wearing the new socks. She trained every day, including the day of the marathon, wearing the socks (one pair every day) in the following sequence: C, A, B and D. Unfortunately, she could not train from 3rd to 22nd September 2022 as she was unwell. She resumed her training on 23rd wearing pair ‘A’ socks and continued with the same sequence till the event day. Identify the pair of socks that Parvathy wore the maximum during her entire training period.",
+   "image": "questions/uceed2023/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The rectilinear hollow box shown on the left is cut along plane 1 and plane 2. Which of the option(s) show(s) correct unfolded pieces?",
+   "image": "questions/uceed2023/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below are tables of a new design. Which table(s) will not tilt, if given a small perturbation in any direction?",
+   "image": "questions/uceed2023/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Imagine that you are travelling in a passenger train, with 22 coaches, depicted by curved black lines in the options. You are sitting on a window seat in the 19th coach (seat position marked as P). At a given instant of time when the train is heading northwards, select the option which will allow you to see the engine at the front clearly through the window of your seat.",
+   "image": "questions/uceed2023/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the moulds shown on the right can be used to make the cake shown on the left?",
+   "image": "questions/uceed2023/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options shown on the right, when folded at the lines, will resemble the paper shown on the left?",
+   "image": "questions/uceed2023/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The faces of a solved Rubik’s Cube are shown in the figure. A 90 degree clock wise turn of a face T is denoted as ‘T+’ and 90 degree anticlockwise rotation is denoted as ‘T –‘. What is the result of the operation T+, D+, R-, L-? All operations are done looking directly at the face.",
+   "image": "questions/uceed2023/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown on the left are all the 6 faces of a cube. Which option can be folded into this cube?",
+   "image": "questions/uceed2023/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2023/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The white part in the shoe sole shown left represents the embossed / raised area. Find out the right footprint of the shoe from the given options.",
+   "image": "questions/uceed2023/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2023/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The following operations are done on the curve shown in the figure. 1. The curve is revolved 360 degrees around the Y axis. 2. The resulting form is then cloned twice around the X axis at 120 degrees to each other. 3. The resulting form is then cloned once about the Y axis at 90 degrees. What is the resulting 3D form?",
+   "image": "questions/uceed2023/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which combination shows lunar eclipse?",
+   "image": "questions/uceed2023/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A boat is moving on the river and following the path as shown by the dashed line. Both the boatmen are facing front and rafting with equal force in the directions shown by the arrows in the options. Which of the options will help the boat to take a right turn?",
+   "image": "questions/uceed2023/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Select the correct sunshade pattern on the illustrated structure. Assume Sun at 45 degree on left as shown.",
+   "image": "questions/uceed2023/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option, when folded, will result in the solid shown?",
+   "image": "questions/uceed2023/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The options show designs for a remote control and its battery cover. Which design will be feasible?",
+   "image": "questions/uceed2023/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Four keyboard layouts were designed to enter text on touch-screen mobile phones. Which of these layouts has the shortest finger travel distance for entering text in the English language? Assume, the mobile is held vertically in the left hand, and a right-handed user presses the keys using only the index finger of the right hand.",
+   "image": "questions/uceed2023/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2023/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Refer to all the sides of a vase shown below. Select the correct order of sectional faces. A 1. Inside eastward, 2. Outside westward mirrored, 3. Inside westward, 4. Outside westward mirrored B 1. Inside westward, 2. Outside eastward mirrored, 3. Inside southward mirrored, 4. Outside westward mirrored C 1. Inside westward mirrored, 2. Outside eastward mirrored, 3. Inside southward, 4. Outside northward D 1. Inside southward, 2. Outside eastward mirrored, 3. Inside westward, 4. Outside northward",
+   "image": "questions/uceed2023/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options can be made by following the instructions given in the image below?",
+   "image": "questions/uceed2023/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Aru bought a new cushion cover from the market. Though the material is cotton, she was not happy with the plain cushion cover and planned to dye it with a colour. She followed the process as shown in the diagram, starting with folding the cover along the Y axis. After the first dye, she made the cushion cover dry and again did the same process, but this time started the folding along the X axis. Find out the pattern she created after the second dye.",
+   "image": "questions/uceed2023/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Select the correct option which lists the animals appearing in the GIF. A. Lizard, Dog, Swan B. Goat, Cat, Crocodile C. Dog, Swan, Seal D. Dog, Goat, lizard",
+   "image": "questions/uceed2023/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Find the exact pattern highlighted in the red square.",
+   "image": "questions/uceed2023/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q58",
+   "number": 58,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A layout director of a newspaper was listening to music loops P, Q, R and S. Subsequently, the director created layouts 1, 2, 3 and 4 for the Music section of the newspaper. Indicate the correct pair of music loop and the layout. A. P-4, Q-3, R-2, S-1 B. P-2, Q-1, R-4, S-3 C. P-3, Q-4, R-1, S-2 D. P-1, Q-2, R-3, S-4",
+   "image": "questions/uceed2023/q58.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q59",
+   "number": 59,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a transparent roller stamp. Identify the print made from the roller.",
+   "image": "questions/uceed2023/q59.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q60",
+   "number": 60,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Find the odd one.",
+   "image": "questions/uceed2023/q60.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q61",
+   "number": 61,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are visual lines that were decoded into names. A. RAGAVENDERAN B. RADHAKRISHNAN C. RAMANABHUSHAN D. THIRUVALLUVAN",
+   "image": "questions/uceed2023/q61.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q62",
+   "number": 62,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the side view of the spring.",
+   "image": "questions/uceed2023/q62.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q63",
+   "number": 63,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the function of these objects? A. Measuring earthquakes B. Weaving cotton C. Toasting bread D. Burning wood",
+   "image": "questions/uceed2023/q63.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q64",
+   "number": 64,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Cathy has less money than David. Cathy and David together have as much money as Alice and Bob together. Alice and David together have less money than Bob and Cathy together. What is the correct richest-poorest pairing? A: Bob-Cathy B: Bob-Alice C: David-Cathy D: Cathy-Alice",
+   "image": "questions/uceed2023/q64.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q65",
+   "number": 65,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2023/q65.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q66",
+   "number": 66,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is a 3D block. Four such blocks are interlocked in a square form. What will be the top view of the blocks after interlocking?",
+   "image": "questions/uceed2023/q66.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q67",
+   "number": 67,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which betel nut cutter will require less force to be applied to cut a betel nut? Consider the hinge points to be at the same line.",
+   "image": "questions/uceed2023/q67.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q68",
+   "number": 68,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A. RAM B. MOTH C. BAT D. SNAKE",
+   "image": "questions/uceed2023/q68.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b1",
+   "number": 69,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "Sketching (30 minutes – 60 marks) Nandu is giving a dance exam in online mode in front of a laptop kept on a table. His mother is prompting from behind. While the exam is going on, his pet cat Poco is running around tumbling over a glass of water, a plate of biscuits and a few books. No one can stop Poco and the exam must go on. Visualize and draw the whole situation as if you are sitting on the floor witnessing the scene. Note: • Make pencil sketches only • Do not use colours Evaluation Criteria: • Observation • Imagination • Selection & composition of objects • Quality of lines • Presentation • Attention to details",
+   "image": "questions/uceed2023/partb1.webp",
+   "options": [],
+   "marks": 60,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  }
+ ],
+ "part_b": {
+  "marks": 60,
+  "duration_min": 30
+ }
+}

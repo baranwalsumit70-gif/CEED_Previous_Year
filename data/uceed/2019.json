@@ -1,0 +1,1457 @@
+{
+ "exam": "UCEED",
+ "year": 2019,
+ "title": "UCEED 2019 (full paper)",
+ "duration_min": 180,
+ "total_marks": 300,
+ "scheme_source": "Official UCEED 2019 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section A: Numerical Answer Type",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section B: Multiple Select Questions",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section C: Multiple Choice Questions",
+   "type": "MCQ"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below are sole designs of slippers, of which some are matched-pairs (one left foot and one right foot). Identify the total number of matched-pairs in the image.",
+   "image": "questions/uceed2019/q01.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "X1 is a 3D form generated from the shape X, using certain 3D operations. It has 11 surfaces in total. If the same operations are carried out on shape Y, how many surfaces would the resulting 3D form have?",
+   "image": "questions/uceed2019/q02.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Fifteen people from different places came together for a family reunion. Each one of them had two gifts each for every other person. When the gifts were exchanged they hugged each other. What is the difference between the number of hugs and the number of gifts exchanged?",
+   "image": "questions/uceed2019/q03.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A tetrahedral puzzle is made of smaller tetrahedrons. Shown below is one side of the puzzle and a small tetrahedron. Assuming that all the faces of the puzzle are same, how many small tetrahedrons are there on the faces of the larger tetrahedron?",
+   "image": "questions/uceed2019/q04.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The picture shows decimal numbers encoded in colors in some other number system. Encodings of six numbers have been given in the picture on the left. Picture on the right shows a multiplication that we need to perform. What decimal number represents the result of this multiplication?",
+   "image": "questions/uceed2019/q05.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A cube has its six faces numbered 1 to 6. A school boy tosses up the cube twice and notes down the two numbers appearing on top in these two tosses. He multiplies these two numbers and notes down the multiplication result. How many unique multiplication results can he possibly get through this tossing game?",
+   "image": "questions/uceed2019/q06.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Three transparent glass pieces with different engravings are shown below. They are to be overlapped, one on top of the other, with the red corner exactly matching each other. What is the total number of triangles in the resultant figure?",
+   "image": "questions/uceed2019/q07.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A diagram of three blocks A, B and C and their direction of movement is shown below. The blocks move continuously in units and change directions after hitting the side walls. From the given position, if block A moves at a speed of 2 units per second, and block B and block C move at a speed of 1 unit per second, what is the least time (in seconds) that is required for all blocks to align exactly one below the other?",
+   "image": "questions/uceed2019/q08.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A UNION of two solids, a pentagonal prism and a hexagonal prism is shown below. The side view (on the right) depicts how the solids intersect. Visualise the new solid formed by their INTERSECTION (the part common to both of them). How many surfaces will the new solid have?",
+   "image": "questions/uceed2019/q09.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A solid object made of cubes is shown below. This object is symmetric about all three axes, and does not contain cavities (no hollow spaces). How many cubes does the solid contain?",
+   "image": "questions/uceed2019/q10.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A solid is drilled using a cylindrical drill in a direction, as shown below. How many surfaces will the solid have after the drilling is complete?",
+   "image": "questions/uceed2019/q11.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The figure below shows a hinged structure made up of 12 sticks. The structure can be elongated and compressed by changing the angle ABR. As shown in the figure, the distance between B and Q is 150√6 (one hundred and fifty times root six) units when the angle ABR is 90 degrees. What will this distance be when the angle ABR is changed to 60 degrees?",
+   "image": "questions/uceed2019/q12.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "In a new form of decimal system, the numbers 0 to 9 are represented by a new set of symbols. For example, the equation 1 + 4 = 5 is represented as equation (i). If in the solution to equation (iv) one digit appears twice, what number will replace the question mark?",
+   "image": "questions/uceed2019/q13.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the area (in cm2) of the black portion, if the square is of length 16 cm?",
+   "image": "questions/uceed2019/q14.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The figure shows two concentric equilateral triangles with a circle within, such that the circle touches all the edges of the triangle. If the radius of the circle is √3 (square root of three), what is the total length of the star shaped outer border formed by the two intersecting triangles?",
+   "image": "questions/uceed2019/q15.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Except for one number, all the four-digit numbers given below are written using a single font. Identify the number that does not use the same font as the other numbers.",
+   "image": "questions/uceed2019/q16.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Two perspective views of the same solid object are shown below. Count the total number of surfaces in the object. Assume hidden surfaces to be flat.",
+   "image": "questions/uceed2019/q17.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The image given below is made out of separate pieces. What is the least number of pieces that need to be moved and/or rotated and/or flipped for achieving symmetry about the central vertical axis?",
+   "image": "questions/uceed2019/q18.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A logo was designed by creating a pattern of orange petals using four semicircles. These petals were then inscribed in a green circular shape with an inner diameter of 14√2 (fourteen times square root of two) units, what is the area of the orange part in the logo? (Assume π = 22/7)",
+   "image": "questions/uceed2019/q19.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shyam runs a dairy. In his cattle herd, each white cow gives 12 litres of milk, each brown cow gives 7 litres of milk and each yellow cow gives 10 litres of milk every day. He has drawn a sketch of his herd which is shown below. Using this sketch, calculate the amount of milk (in litres) produced by his diary per day?",
+   "image": "questions/uceed2019/q20.webp",
+   "options": [],
+   "marks": 3,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Tile X was used to create a seamless pattern when arranged as shown below. Which tile(s) from the options will create a seamless pattern (pattern without gaps)?",
+   "image": "questions/uceed2019/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following statements related to Indian musicians is/are TRUE? A. Ustad Allah Rakha and Ustad Zakir Hussain are known for playing the Tabla B. Pandit Nikhil Banerjee and Ustad Vilayat Khan are known for playing the Sitar C. Ustad Ali Akbar Khan, Ustad Amjad Ali Khan and Dr. L. Subramaniam are known for playing the Violin D. Pandit Ravi Shankar and Pt.Hariprasad Chaurasia are known for playing the Shehanai",
+   "image": "questions/uceed2019/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options on the right can be formed by folding the profile shown on the left?",
+   "image": "questions/uceed2019/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In a 3D structure made of cubes of equal size, an L shaped hole is made by removing a few cubes, as shown on the left. Which of the 3D structures in the options on the right would successfully pass through the L shaped hole, given that that they are also made of cubes of same size?",
+   "image": "questions/uceed2019/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The figure given below shows six bar charts corresponding to the volume of agricultural produce from farms of various farmers. The actual quantities are also shown in the figure. Red bars indicate tomatoes, green bars indicate leafy vegetables, and blue bars indicate berries. Assume that they have seen each other’s bar charts. Who can correctly make at least one of the following statements? (i) Everyone who produced any one item more than what I produced, she also produced every other item more. (ii) Everyone who produced one item less than what I produced, she also produced at least one other item less. A. Vinita B. Priya C. Neela D. Suneeta",
+   "image": "questions/uceed2019/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The figure shows four road networks. Which of these four road networks can be traversed by a traveller, such that the following challenge can be satisfied: “The traveller must cover all the roads in the network. She is allowed to visit a city more than once, but she is not allowed to travel on any road more than once. Also, the traveller must come back to the city where she starts.”",
+   "image": "questions/uceed2019/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The grid of squares shown in the figure is to be tiled (covered with tiles) with the tiles shown in the options. The covering tiles must not overlap and should not have gaps around them. Only four squares in the middle are not to be tiled. Once a tile is chosen, other tiles must be of that type only. Tiles can be flipped and rotated if required. Which of the tiles can be used to tile the given grid?",
+   "image": "questions/uceed2019/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Suresh, Biju and Tina bring one gift each. When they meet, they swap their gifts in such a way that no one gets back what they had brought with them. The gifts are, a book, a pen, and a ball. Suresh says: I gave my gift to the one who gave away the ball. Biju says: I received my gift from the one who gave gift to the one who gave away the ball. Tina says: I got what I always wanted. Biju says: But Tina, you had to give away your pen. Which of these statements is/are TRUE? A. Tina gets the Ball B. Tina gets the Book C. Suresh gets the pen D. Biju gets the Book",
+   "image": "questions/uceed2019/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "If the geometric solid blocks shown below, are cut along a single flat plane, which of these can have the cross section of a regular hexagon (all sides equal)? Assume, all blocks are extruded from polygons with sides of equal length.",
+   "image": "questions/uceed2019/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The following patterns are made on a wall by using ceramic tiles. Which of the given patterns is/are made from a single type of tile?",
+   "image": "questions/uceed2019/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following statements about the areas of Indian states is/are TRUE? A. Arunachal Pradesh is larger than Kerala B. Punjab is larger than Assam C. Chhattisgarh is larger than Jharkhand D. West Bengal is larger than Uttarakhand",
+   "image": "questions/uceed2019/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Image P shows a portion of a larger photograph. Some operations have been done on that photograph using an image manipulation software. Image Q shows a portion of the resulting photograph. Identify the option(s) that specifies/specify the correct operations. A. Rotate clockwise by 90 degrees, flip horizontally, then rotate clockwise by 90 degrees B. Rotate clockwise by 180 degrees, then flip horizontally C. Rotate clockwise by 180 degrees, then flip vertically D. Rotate clockwise by 90 degrees, flip vertically, then rotate clockwise by 90 degrees",
+   "image": "questions/uceed2019/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following birds is/are native to (found in) India?",
+   "image": "questions/uceed2019/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The word given below uses a particular font. Which option(s) belongs/belong to the same font?",
+   "image": "questions/uceed2019/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A set of two frames with square openings when perfectly overlapped with each other allow light though it in certain patterns. Shown below are four sets of such frames. These frames are either hinged (A and B) or pivoted (C and D) to each other. Assuming that the red frames are fixed and the blue frames are allowed to move, which option(s) will allow light to pass through as in the pattern shown on the left?",
+   "image": "questions/uceed2019/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Refer to the tools below and read the statements. Based on what you can see, which of the following options is/are correct? A. All tools have atleast one common working principle B. All of them can be used for cutting fabric C. Only one has spring back element, at least one has provision to crack nuts D. Three of them have a provision to crack nuts",
+   "image": "questions/uceed2019/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Multiple pages of a book are often printed on a single sheet. The sheet is later folded and cut appropriately to get the pages in a correct sequence and orientation. Mistakes happened while printing this particular 16 page booklet. The sheet was printed with pages numbered and oriented as shown on the left. The sheet was folded and cut in the sequence as shown on the right. Given this, which of the options is/are TRUE about the final booklet? A. Page 13 appears before page 10 B. Page 11 is the last odd-numbered page C. Page 4 is the first even-numbered page D. All pages appear in the correct orientation",
+   "image": "questions/uceed2019/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A bag contains 20 socks, of which 10 are white and 10 are black. If the socks are drawn without replacement, which of the options is/are TRUE? A. If 1 sock is drawn at random, the chance that it is white is 50% B. If 2 socks are drawn at random, the chance that both of them are the same colour is 50% C. If 3 socks are drawn at random, the chance that at least two of them are the same colour is higher than if only 2 socks are drawn at random D. If 4 socks are drawn at random, the chance that at least two of them will be the same colour is higher than if only 3 socks are drawn at random",
+   "image": "questions/uceed2019/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In the figure below, a person is putting small packets of potatoes in one of the bins A, B or C. The packets are placed on a table, and the bins A, B and C are placed on tables which are lower in height as compared to table on which the packets rest. Which of the following statements is/are TRUE? A. Lifting the bag from the table and placing it in bin B will be less effortful compared to lifting and placing it in bin C B. Lifting the bag from the table and placing it in bin A will be more effortful compared to sliding it in bin C C. Lifting the bag from the table and placing it in bin B will be less effortful than sliding it to bin C D. Sliding the bag from the table to bin C will be less effortful than lifting it and placing it in bin C",
+   "image": "questions/uceed2019/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In a town, there are four kinds of persons: Mizrabs, Frets, Dictions and Scripts. People of any given kind play exactly two musical instruments. An instrument is played exactly by people of two kinds. Some Mizrabs play Tabla. Some Frets play Sitar. The kind that plays Harmonium does not play Sarod. The kind that plays Tabla does not play Sitar. Mizrabs and Dictions do not play the same instrument. Frets and Scripts do not play the same instrument. Dictions do not play Harmonium. Which of the following is/are TRUE? A. Frets do not play Tabla B. Scripts play Tabla C. Mizrabs play Harmonium D. Dictions play Sitar",
+   "image": "questions/uceed2019/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.19,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2019/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The word given below uses a particular font. Which option belongs to the same font?",
+   "image": "questions/uceed2019/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2019/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An envelope made of a single piece of paper is taken, and a few cuts are made on it. The envelope and the cuts are shown below. Identify the resulting figure when the envelope is unfolded?",
+   "image": "questions/uceed2019/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown in the four figures A, B, C, and D on the right, are broken lines drawn on a transparent sheet. Each figure is folded over along the dotted lines as shown. Identify the correct option that will generate the motif shown on the left.",
+   "image": "questions/uceed2019/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A light source is attached to a rod fixed in the centre of the ceiling of a square room. This source rotates 360 degrees with the rod as its axis. This source projects a red beam of light onto the four walls of the room. This setup is shown in the isometric view and the side view in the figure below. Identify the correct path of the beam of light on the four walls of the room.",
+   "image": "questions/uceed2019/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The figure below shows the top view, the front view, and the side view of a three- dimensional solid object. What is the minimum number of surfaces that a solid with these views, can have? Assume that there are no hidden lines. A. 12 B. 14 C. 16 D. 30",
+   "image": "questions/uceed2019/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Sheetal is running. Which option denotes the most natural pose?",
+   "image": "questions/uceed2019/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the correct profile of the cricketer that corresponds to the given front pose.",
+   "image": "questions/uceed2019/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Seema on the left, is looking at a mirror. Which option shows her reflection correctly?",
+   "image": "questions/uceed2019/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Kavita is holding a lit torch below her face as she narrates a ghost story to her friends in a dark room. Which option shows the lighting correctly?",
+   "image": "questions/uceed2019/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option correctly represents the top view for the given perspective view?",
+   "image": "questions/uceed2019/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A milkman is returning from his trip on his bicycle. He has two empty containers of 5 litres and 3 litres hanging on one side of the bicycle, and a full 8 litres milk container on the other side. He was not able to ride the bicycle properly. So he stopped and decided to distribute the milk, so that the load becomes balanced on the both sides of the bicycle. Unfortunately he has forgotten his measuring cup on his last stop. How many minimum turns will it take for him to be able to distribute the milk into two equal halves to balance the load? Ignore the weight and other material properties of the containers and the bicycle. A. 6 B. 7 C. 8 D. 9",
+   "image": "questions/uceed2019/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Four students P, Q, R and S are shown a box which contains a few white balls, and a few red balls. Their teacher asks each of them individually to make a statement. The teacher knows that exactly one of them is a liar and others are not. From the statements that they make, the teacher is able to find out who the liar is. Given below are the statements made by the students. Who is the liar? P says: There are equal number of red balls and white balls. Q says: P is a liar and there are 3 red balls and 2 white balls. R says: Q is not a liar and there are some red balls and some white balls in the box. S says: R is not a liar. A. P is the liar B. Q is the liar C. R is the liar D. S is the liar",
+   "image": "questions/uceed2019/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below is an image with straight lines, in which, a tilted-square has been cut out. From the given options identify the missing cut out of the square that completes the original image.",
+   "image": "questions/uceed2019/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A T-shirt with folding marks and the folding sequence is shown on the left. The folding is done backwards and perfectly along the lines. After completing all the folds, the T-shirt is then turned around. Identify the correct folded T-shirt from the options on the right.",
+   "image": "questions/uceed2019/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A paper strip is rolled and then punched by a triangular punch, as shown below. After unrolling the paper strip, what would be the pattern of holes on the paper?",
+   "image": "questions/uceed2019/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q58",
+   "number": 58,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the option that will replace the question mark.",
+   "image": "questions/uceed2019/q58.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q59",
+   "number": 59,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "How should the two solids be joined in order to form a tetrahedron? A. ci, ag, be B. af, bg, ci C. ae, ci, bf D. ci, ae, dh",
+   "image": "questions/uceed2019/q59.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q60",
+   "number": 60,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Perspective view of an object is shown below. The object is rotated 180 degrees around y- axis (when viewed from a point on the positive y-axis towards the origin) and then similarly rotated 180 degrees around z-axis. Which of the following perspective view options will be the result of the rotations? Assume positive x and y axes point in the direction of the viewer.",
+   "image": "questions/uceed2019/q60.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q61",
+   "number": 61,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "On a glass entrance door of a building, there is an arrow sign pointing towards the newly shifted office space on the first floor. The sign is printed on a paper and pasted on the outside of the door using two tapes, one at the top-middle, and other at the bottom-middle. Due to the frequent use of the door, the top tape is peeled off, and the paper falls with the bottom tape holding it. After falling, from inside the building one can see the arrow sign pointing towards the Southwest direction. If that is the case, in which direction was the arrow sign originally pointing to (as seen from outside)? A. Southeast B. Northeast C. Northwest D. North",
+   "image": "questions/uceed2019/q61.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q62",
+   "number": 62,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A cube and a truncated cone are shown below. The cube has dimensions 10 × 10 × 10 units. The truncated cone has a base diameter of 12 units, height of 11 units and top diameter of 6 units. Imagine these two solids are intersecting while positioned coaxially on the same base. Further imagine the cube vanishes completely along with the intersected portion of the truncated cone. What remains?",
+   "image": "questions/uceed2019/q62.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q63",
+   "number": 63,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Afreen is a teacher. She decides to give biscuits to her students Javed, Jai, Joshua and Jaspreet. She has biscuits of four different sizes, all of which have the same perimeter and thickness. The proportions of the biscuits are shown below. She asks Javed, Jai, Joshua and Jaspreet, in that order, to pick biscuits in descending (largest to smallest) order of volume. Which biscuits should Jai and Jaspreet pick up respectively? A. Q and R B. P and S C. Q and S D. P and R",
+   "image": "questions/uceed2019/q63.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q64",
+   "number": 64,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A crocodile at point P sees four meatballs at A, B, C and D across the river. The crocodile moves with the same speed on ground as well as in water. If the speed of river is half the speed of crocodile, which meatball can it catch in the shortest time?",
+   "image": "questions/uceed2019/q64.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q65",
+   "number": 65,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which number will replace the question mark? A. 21 B. 24 C. 28 D. 30",
+   "image": "questions/uceed2019/q65.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q66",
+   "number": 66,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which black shape from the options will match the white shape in the figure, using simple rotation.",
+   "image": "questions/uceed2019/q66.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q67",
+   "number": 67,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The figure below shows a 3 × 3 cube with 4 colours. The same coloured shapes are detached and shown separately for reference. Identify the shape of the red block from the given options.",
+   "image": "questions/uceed2019/q67.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q68",
+   "number": 68,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2019/q68.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q69",
+   "number": 69,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Jaya, Sushama, Rama, Dilip, Sudhir and Arun are doctors working in a hospital specialising in gynaecology, neurosurgery, paediatrics, orthopaedics, anaesthesia and intensive care, not necessarily in that order. What is Rama’s specialisation if the following conditions are to be met:  Jaya, Arun and Sushama work together.  Neurosurgeons always need the help of orthopaedic surgeons in the operation theatre.  Orthopaedic surgeries cannot happen on the same days that gynaecological surgeries happen.  Gynaecologists need paediatricians on standby during their operating hours.  Though Sudhir and Dilip work together, neither has ever met Sushma in the hospital.  All specialisations except intensive care need to work with Arun, the anaesthetist.  Doctors don’t work together other than as mentioned above. A. Neurosurgery B. Intensive care C. Orthopaedics D. Paediatrics",
+   "image": "questions/uceed2019/q69.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q70",
+   "number": 70,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below on the left is a Ferris wheel which is not in motion. A photographer has clicked a photograph of the Ferris wheel while it was rotating at its maximum speed in an anti-clockwise direction. Which of the options below is the image that he has captured?",
+   "image": "questions/uceed2019/q70.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q71",
+   "number": 71,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2019/q71.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q72",
+   "number": 72,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the correct order of rotation.",
+   "image": "questions/uceed2019/q72.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q73",
+   "number": 73,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The following images are iconic art forms/products of certain countries. Identify the correct set of countries they all can be predominantly attributed to. The individual countries in each set are in a random sequence. A. India, Turkey, Mongolia, Russia B. Mongolia, Burma, Afghanistan, India C. India, Russia, Japan, Turkey D. Pakistan, Japan, India, Mongolia",
+   "image": "questions/uceed2019/q73.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q74",
+   "number": 74,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Refer the following images of a metal artefact made using traditional manual tools, skills and processes. Identify the correct set of operations required to make it. A. Forging, Bending, Punching, Twisting B. Casting, Bending, Punching, Twisting C. Twisting, Drilling, Punching, Bending D. Bending, Casting, Forging, Punching",
+   "image": "questions/uceed2019/q74.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q75",
+   "number": 75,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Refer to the chairs shown below. Which of the following options is TRUE? A. P is most stable in terms of centre of gravity and R is made of least number of visible parts B. S is made of least number of visible parts and Q is most stable in terms of centre of gravity C. P is most stable in terms of centre of gravity and S is made of least number of visible parts D. R is ergonomically comfortable and Q is most stable in terms of centre of gravity",
+   "image": "questions/uceed2019/q75.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q76",
+   "number": 76,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Refer to the following image of a wooden product and read the statements below. 1. It has provision for cracking nuts, and it has a good grip 2. It has a good grip, and it has provision for opening cans as well as cracking nuts 3. It has provision for a grinding nuts, and its making involves drilling, twisting, and casting 4. Its making involves drilling, turning, and twisting Which of the following options is correct? A. 1 is true, 2 and 3 are false B. 2 is true, 3 and 4 are false C. 3 is true, rest are false D. 4 is true, 1 and 3 are false",
+   "image": "questions/uceed2019/q76.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q77",
+   "number": 77,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown is a quadrant that is mirrored first on x-axis and then on y-axis. Identify the correct complete figure from the given options.",
+   "image": "questions/uceed2019/q77.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q78",
+   "number": 78,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Thamarai’s father has made a roti for her lunch. She folds the roti in the following sequence and packs it into her lunch box. Identify the folded roti.",
+   "image": "questions/uceed2019/q78.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q79",
+   "number": 79,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An unwrapped cube is shown below. This cube has cuts of specific shapes on all sides. When the cube is folded, what would be the view as seen from direction X?",
+   "image": "questions/uceed2019/q79.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q80",
+   "number": 80,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The four figures below show a hand gripping a cylinder. In which of these figures, will the grip exert the maximum force?",
+   "image": "questions/uceed2019/q80.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q81",
+   "number": 81,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Four cut-outs of shapes (labelled p, q, r, s) are shown below. Using one or more of the cut- out pieces, how many unique combinations can be made that will create a square/rectangle? A. 4 B. 5 C. 6 D. 3",
+   "image": "questions/uceed2019/q81.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q82",
+   "number": 82,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The figures show simplified shapes of the neck portion of the vertebral column of a horse. Which of the options is most correct?",
+   "image": "questions/uceed2019/q82.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q83",
+   "number": 83,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "How many times is the area of the outermost triangle compared to the area of the innermost triangle? A. 16 B. 9 C. 9.42 D. 12",
+   "image": "questions/uceed2019/q83.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q84",
+   "number": 84,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark as the frog jumps in an animation sequence?",
+   "image": "questions/uceed2019/q84.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q85",
+   "number": 85,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2019/q85.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1.32,
+   "partial": false,
+   "explanation": ""
+  }
+ ]
+}

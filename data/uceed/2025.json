@@ -1,0 +1,1018 @@
+{
+ "exam": "UCEED",
+ "year": 2025,
+ "title": "UCEED 2025 (Part A)",
+ "duration_min": 120,
+ "total_marks": 200,
+ "scheme_source": "Official UCEED 2025 question paper, instructions page",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section 1: Numerical Answer Type (NAT)",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section 2: Multiple Select Questions (MSQ)",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section 3: Multiple Choice Questions (MCQ)",
+   "type": "MCQ"
+  },
+  {
+   "id": "s4",
+   "name": "Part B: Drawing (not auto-scored)",
+   "type": "SUBJECTIVE"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A painter mixes white and black paints to create different shades in two different buckets. He prepares 10 kg in one bucket with 20% black paint in it. He then prepares 20 kg of another shade in the second bucket with 20% black paint in it. He pours the second bucket into the first one. What is the percentage of black paint in the mixture?",
+   "image": "questions/uceed2025/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "“Betty bought some butter but the butter was too bitter, so she put a little gummy to make the bitter butter yummy.” In the above sentence, if you replace every letter ‘t’ with letter ‘b’, what is the total number of instances in which the same letter appears at least twice in a word?",
+   "image": "questions/uceed2025/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "In the 3 × 3 square on the left, the numbers from 1 to 9 have been filled so that the sum in each row / column / diagonal adds up to 15. If the same exercise is to be carried out for the 4 × 4 square, using the numbers from 1 to 16, what will be the sum of the numbers in each row / column / diagonal?",
+   "image": "questions/uceed2025/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "10 people are standing in a circle. Each person is assigned a number as shown in the figure below. The first person (numbered 1) is removed. Thereafter, in the clockwise direction, every third person is removed and this is repeated till only two people are left. What is the sum of the numbers assigned to the two people who are left at the end?",
+   "image": "questions/uceed2025/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A cube 4 cm x 4 cm x 4 cm has all its corners chamfered as shown in the figure below. On each of its faces it has got a small tetrahedral notch having edges of 1 cm each. What is the sum of the number of vertices and the number of edges in this solid?",
+   "image": "questions/uceed2025/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "With a straight cut you can slice a circular piece of paper into two pieces. A second cut that crosses the first cut will produce a maximum of four pieces. What is the maximum number of pieces that you can get with a total of four straight cuts?",
+   "image": "questions/uceed2025/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What is the highest number of occurrences of a shape in the figure shown?",
+   "image": "questions/uceed2025/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Each of the rings in the chain in the given figure has an outer diameter of 5 cm and a cross-sectional diameter of 1 cm. What is the maximum end to end length of the chain in cm?",
+   "image": "questions/uceed2025/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "If 1 inch = 25 mm = 6 pica and 1 pica = 12 points = 16 pixels, what is 6 points + 2 inches + 3 picas + 8 pixels + 25 mm, represented in pixels?",
+   "image": "questions/uceed2025/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What number will replace the question mark?",
+   "image": "questions/uceed2025/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "What three-digit number can be made from the digits 2, 3, 5, and 7, such that no two digits of the three-digit number are the same and the three-digit number is divisible by each of the digits in it?",
+   "image": "questions/uceed2025/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "27 cubes of edge 10 cm are arranged to create a larger cube. If the cubes at the eight corners are replaced with spheres of diameter 10 cm, what is the minimum number of cubes that do not touch any of the spheres?",
+   "image": "questions/uceed2025/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Some of the shapes in the image K are either flipped or rotated in the image J. What is the number of flipped shapes in image J?",
+   "image": "questions/uceed2025/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many different patterns of pens are present in the given figure?",
+   "image": "questions/uceed2025/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options below can be rearranged to make image Q?",
+   "image": "questions/uceed2025/q15.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "The Tropic of Cancer passes through which of the states shown below?",
+   "image": "questions/uceed2025/q16.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the following is / are TRUE for the strip of paper shown in the image? A. It has two edges. B. An ant can walk all over the surface of the strip without having to cross an edge. C. A rotating belt that is similar to the strip of paper will have a uniform wear and tear. D. This is an optical illusion that can be created as a 2D image but is not possible in 3D.",
+   "image": "questions/uceed2025/q17.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options is / are CORRECT? A. The cap of a water bottle is tightened by rotating it in the clockwise direction (as seen from the top). B. To turn on a tap, the tap head is rotated clockwise; to turn it off it is rotated counter- clockwise (as seen from the top). C. To loosen a nut of a car wheel, a spanner is turned counter-clockwise clockwise (from the point of view of the person using the spanner). D. The earth as seen from the North Pole rotates clockwise about its axis.",
+   "image": "questions/uceed2025/q18.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "In the image below, gear 1 rotates in the direction of the arrow. Which of the statements is / are CORRECT? A. 1 and 6 rotate in the same direction. B. 3 and 6 rotate in the opposite direction. C. 1 and 4 rotate in the opposite direction. D. 2 and 6 rotate in the same direction.",
+   "image": "questions/uceed2025/q19.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options does NOT / do NOT match the pieces in the jigsaw puzzle shown in image K?",
+   "image": "questions/uceed2025/q20.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "P and Q show two different views of the same solid object. Which of the options represent(s) the top view of the solid object?",
+   "image": "questions/uceed2025/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which consultant(s) to the Government of India suggested that the metal lota (shown in the given figure) used by many Indians is an appropriate symbol for indigenous design traditions? A. Walter Gropius B. Charles Eames C. Hannes Meyer D. Ray Eames",
+   "image": "questions/uceed2025/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Given below are the silhouettes of two iconic figures in Indian history. Which of the following statements is / are TRUE? A. Both had degrees in law B. Both spent time in South Africa C. The birthdays of both are in the same month D. Both dressed in a manner that expressed their ideology",
+   "image": "questions/uceed2025/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Centuries ago, a rich man left behind a treasure represented as a red dot, in the schematic drawing below. If the corners of the triangle represent central locations in the states of Bihar, Telangana and Rajasthan, which is / are the state(s) where one could hunt for this treasure? A. West Bengal B. Chhattisgarh C. Punjab D. Madhya Pradesh",
+   "image": "questions/uceed2025/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options has / have been created by using only a single wire?",
+   "image": "questions/uceed2025/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options will replace the question mark? A. TATA B. AAAAAA C. TAAT D. TTT",
+   "image": "questions/uceed2025/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options has / have shapes that DO NOT match the outlines in figure K?",
+   "image": "questions/uceed2025/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "An object was sharply focused and a photograph was taken using a camera. The photographer wants to blur the background (change the depth of field) in the next photograph. This can be achieved by changing the A. size of opening of the lens (aperture). B. distance of the object from the camera and again focusing. C. shutter speed to change the duration for which light enters the camera. D. focal length of the lens.",
+   "image": "questions/uceed2025/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options can be generated by revolving the quadrilateral in image K, about its edge?",
+   "image": "questions/uceed2025/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the length of the edge of the largest cube that can be placed inside a sphere of radius 10 cm? A. 10 / (√ 2) cm B. 10 / (√ 3) cm C. 20 / (√ 2) cm D. 20 / (√ 3) cm",
+   "image": "questions/uceed2025/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the total number of triangles in the figure given below? A. 24 B. 25 C. 26 D. 27",
+   "image": "questions/uceed2025/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Image K is rotated by an angle of 45 degrees anticlockwise. Which option represents the rotated image?",
+   "image": "questions/uceed2025/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options is the correct logo of India Post?",
+   "image": "questions/uceed2025/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the next number in the sequence below? 341, 214, 123, 62, 25, ? A. 6 B. 8 C. 9 D. 7",
+   "image": "questions/uceed2025/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option is the odd one out? A. WOW MADAM B. CIVIC ROTATOR C. SOLO LEVEL D. NOON SAGAS",
+   "image": "questions/uceed2025/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option will replace the question mark?",
+   "image": "questions/uceed2025/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Phulkari, Chikankari, Sambalpuri and Paithani are weaving traditions from different states of India. Which option lists them in the correct sequence? A. Uttar Pradesh, Maharashtra, Assam, Punjab B. Punjab, Uttar Pradesh, Odisha, Maharashtra C. Uttar Pradesh, Odisha, Punjab, Maharashtra D. Odisha, Uttar Pradesh, Assam, Punjab",
+   "image": "questions/uceed2025/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the number of fonts used in the following sentence? A. 3 B. 6 C. 5 D. 9",
+   "image": "questions/uceed2025/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The _______ government organizes the Hornbill Festival each December, promoting cultural heritage and fostering interaction between tribes. The festival has been named after a ______. A. Chhatisgarh, bird B. Nagaland, bird C. Manipur, flower D. Shillong, tribal musical instrument",
+   "image": "questions/uceed2025/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The lost wax process is used for ______________. A. Honey making B. Jaggery making C. Batik painting D. Metal casting",
+   "image": "questions/uceed2025/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "You need to hang a large rectangular picture frame on a wall in an empty room. To ensure that it is vertical (and not tilted), which of the following will help you hang the picture correctly (not tilted)? (No additional items are to be used other than the ones specified in each of the options) A. A wooden stick, a cutter and a pencil B. A pencil, a compass and a cutter C. A flexible and transparent pipe and a mug of water D. Some card paper, a steel-ruler and a pair of scissors",
+   "image": "questions/uceed2025/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options is the odd one? A. Cobra B. Krait C. Rat Snake D. Viper",
+   "image": "questions/uceed2025/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following options is the odd one? A. Electroplating B. Anodizing C. Powder Coating D. Drilling",
+   "image": "questions/uceed2025/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "What is the next number in the sequence below? 7, 11, 18, 30, 50, ___ A. 83 B. 84 C. 85 D. 86",
+   "image": "questions/uceed2025/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The well-known masterpiece “Mona Lisa” was painted by Leonardo Da Vinci in the 16th Century. Nearly 500 years later another artist made a satirical reference to it; he copied the “Mona Lisa” but painted a moustache on her! Which art movement was this artist associated with? A. Dadaism B. Cubism C. Impressionism D. Pop-art",
+   "image": "questions/uceed2025/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options matches the fruit and the leaf correctly? (the images are not to scale) A. Mango-1, Chikoo-2, Guava-3, Jackfruit-4 B. Mango-3, Chikoo-4, Guava-2, Jackfruit-1 C. Mango-4, Chikoo-2, Guava-3, Jackfruit-1 D. Mango-2, Chikoo-3, Guava-1, Jackfruit-4",
+   "image": "questions/uceed2025/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which are the rivers numbered from 1 to 4 in the map below? A. Ravi, Ganga, Krishna, Cauvery B. Sutlej, Yamuna, Godavari, Cauvery C. Indus, Ganga, Godavari, Krishna D. Chenab, Yamuna, Godavari, Cauvery",
+   "image": "questions/uceed2025/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the sequences in the options will result in the right pattern for a running man?",
+   "image": "questions/uceed2025/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the following is the hardest wood? A. Teak B. Thorny Acacia C. Mango D. Rosewood",
+   "image": "questions/uceed2025/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Hex codes are used to specify colours on the computer. What colour is the Hex Code CCCCCC? A. White (100% white) B. Black (100% black) C. Dark Grey (80% black, 20% white) D. Light Grey (20% black, 80% white)",
+   "image": "questions/uceed2025/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which is the correct representation in the options, if the image K shown below is flipped about the vertical axis (shown on the right side of K)?",
+   "image": "questions/uceed2025/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shapes are cut out from two Black Discs, Disc-X and Disc-Y as given below. Identify the correct image, when Disc-Y is kept on top of Disc-X and rotated 60 degrees anti-clockwise.",
+   "image": "questions/uceed2025/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "In the cursed land of Weirdisthan, strength of animals was disproportionately distributed. Horse has half the strength of a Dog and four times the strength of an Elephant. Monkey has three times the strength of a Rhino. Elephant has half the strength of a Rhino. One Dog was becoming a danger for other animals and they decided to assign a team of animal soldiers to overpower him. Which team of soldiers managed to overpower the dog? A. One Rhino and One Monkey B. One Rhino, One Horse and One Elephant C. One Horse and One Monkey D. Two Horses",
+   "image": "questions/uceed2025/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A clock is displaced horizontally at a uniform rate along the direction shown. If the tip of the hour hand is traced from 2 AM to 9 AM, which option shows the correct tracing pattern?",
+   "image": "questions/uceed2025/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which of the options shows the word “TRANSFORM” as it would appear after it is reflected horizontally along AXIS 1 and then vertically along AXIS 2, as indicated in the figure below?",
+   "image": "questions/uceed2025/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The shape L is extruded along Z-axis to form a solid as shown in the figure. How many shapes in the Set K will have more than 8 surfaces when extruded along Z-axis? A. 2 B. 3 C. 4 D. 5",
+   "image": "questions/uceed2025/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Residents of planet Earthella are planning to abandon it and fly to planet Marsella because of an acute water crisis. They may choose any of the flight paths connecting Earthella to Marsella through a set of intermediate refuelling stations. How many unique flight paths be charted out if paths cannot retrace any segment that they have already traversed or revisit any station (including Earthella)? A. 18 B. 19 C. 20 D. 21",
+   "image": "questions/uceed2025/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b1",
+   "number": 58,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "[50 Marks] Drawing The competitive examinations are finally over and you are going on a holiday. You are at the nearest railway station with your family and relatives, waiting for the train that you can see, arriving. The platform is bustling with activity. Other travellers with luggage, vendors and porters (and whatever else you are likely to observe) are also on the platform. Imagine and draw what you see, giving prominence to your family and relatives. Note: • Make pencil sketches only • Do not use colour Evaluation Criteria: • Observation • Composition of figures and objects • Sense of perspective and proportion • Quality of lines • Attention to details",
+   "image": "questions/uceed2025/partb1.webp",
+   "options": [],
+   "marks": 50,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b2",
+   "number": 59,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "[50 Marks] Design Aptitude A visit to a museum or a zoo is always something we look forward to with much excitement. But such visits are very tiring too; after about an hour or so we look for a place to sit – a chair or bench, that is never nearby. What if we could carry our own chair everywhere? Design a portable seating device that you could carry in your backpack or hand bag. It should be light enough to carry around, small enough to fit into your bag, easy to use, and good to look at. Show the seating device when: 1) it has just been taken out of the bag and 2) it is ready to sit on. Note • Make pencil sketches only • Do not use colour • Explain your design only through visuals and short labels. • Do not write separate explanations. Evaluation Criteria • Suitability of the design for the given context • Ease of carrying and use • Uniqueness of design • Attention to detail • Explanation of features through visuals only • Clarity of the sketch and quality of presentation",
+   "image": "questions/uceed2025/partb2.webp",
+   "options": [],
+   "marks": 50,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  }
+ ],
+ "part_b": {
+  "marks": 100,
+  "duration_min": 60
+ }
+}

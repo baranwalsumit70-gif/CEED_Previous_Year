@@ -1,0 +1,1185 @@
+{
+ "exam": "UCEED",
+ "year": 2022,
+ "title": "UCEED 2022 (Part A)",
+ "duration_min": 150,
+ "total_marks": 240,
+ "scheme_source": "Official UCEED 2022 Information Brochure, section 15",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section 1: Numerical Answer Type (NAT)",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section 2: Multiple Select Questions (MSQ)",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section 3: Multiple Choice Questions (MCQ)",
+   "type": "MCQ"
+  },
+  {
+   "id": "s4",
+   "name": "Part B: Drawing (not auto-scored)",
+   "type": "SUBJECTIVE"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A solid square pyramid has triangular cut-outs that pass through and through, as shown in the figure. How many surfaces are there in the resultant solid?",
+   "image": "questions/uceed2022/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The figure shows different paths for going from A to B. The directions of the paths are indicated by arrows. No node can be visited twice. What is the total number of different paths to go from A to B?",
+   "image": "questions/uceed2022/q02.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s1",
+   "type": "NAT",
+   "text": "",
+   "image": "questions/uceed2022/q03.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below is a book shelf that has a kid’s adventure novel in a book series of 9 volumes. The spines (binding side) of these books contain parts of a treasure map. What is the sequence of the books that forms the completed treasure map? Enter the answer as a single nine-digit integer.",
+   "image": "questions/uceed2022/q04.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Perform the following steps: Step 1: Start with x=1, y=2 Step 2: Replace x by x multiplied by y Step 3: Replace y by y+1 Step 4: If y=5, then go to Step 6, otherwise go to Step 5 Step 5: Go to Step 2 Step 6: Stop What is the value of x?",
+   "image": "questions/uceed2022/q05.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The animation depicts morphing of faces and abstract forms. A face consists of two eyes, two ears, a nose and a mouth. How many unique faces appear in this morphing animation?",
+   "image": "questions/uceed2022/q06.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": "",
+   "note": "In the real exam this question showed an animated GIF. The printed paper only has a still picture, so it may not be answerable here."
+  },
+  {
+   "id": "q7",
+   "number": 7,
+   "section": "s1",
+   "type": "NAT",
+   "text": "If SQ = QR = RS = SP = PQ and PR = 21 units, what is the area of the BLACK portion? (Assume π= 22/7)",
+   "image": "questions/uceed2022/q07.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q8",
+   "number": 8,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A circle and a semicircle are inscribed in a square as shown below. What fraction of the area of the square is the blue shaded area?",
+   "image": "questions/uceed2022/q08.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q9",
+   "number": 9,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A total of 200 people were surveyed for newspaper readership. It was found that 100 people read publication X, 120 people read publication Y and 50 people do not read either X or Y. What is the total number of people who read either publication X or publication Y but not both?",
+   "image": "questions/uceed2022/q09.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q10",
+   "number": 10,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Row 1 shows a word with 7 partial letters. Row 2 contains the parts that complete the word in Row 1. The parts in Row 2 are arranged randomly. What should be the correct sequence in Row 2?",
+   "image": "questions/uceed2022/q10.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q11",
+   "number": 11,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A square of side 10 units, shaded in yellow, is cut using a square of side 5 units as shown in the figure. What is the perimeter of the resulting shape, shaded in yellow?",
+   "image": "questions/uceed2022/q11.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q12",
+   "number": 12,
+   "section": "s1",
+   "type": "NAT",
+   "text": "X is three times as old as Y was three years ago. After 17 years, Y will be as old as X is today. What is the sum of the ages of X and Y today?",
+   "image": "questions/uceed2022/q12.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q13",
+   "number": 13,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Shown below are three tubes P, Q and R with coloured marbles. Each tube can hold a maximum of 5 marbles. Only one marble can be transferred in a move. What is the minimum number of moves required to transfer the red marble from tube ‘P’ to the bottom of tube ‘R’?",
+   "image": "questions/uceed2022/q13.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q14",
+   "number": 14,
+   "section": "s1",
+   "type": "NAT",
+   "text": "How many right-angled triangles are there in the image?",
+   "image": "questions/uceed2022/q14.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q15",
+   "number": 15,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The image shows a hanging sculpture created by tying fish-shaped cutouts of different weights by blue strings on brown sticks, as shown. The sticks and strings have negligible weight. The sculpture remains balanced after it is suspended from a ceiling. If the weight of the black fish is 5 grams, what is the weight (in grams) of the red fish?",
+   "image": "questions/uceed2022/q15.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q16",
+   "number": 16,
+   "section": "s1",
+   "type": "NAT",
+   "text": "A system of gears and belts is shown below. The diameters of the gears M, N, P, Q, R and S are 3, 1, 2, 1, 3 and 2 meters respectively. If the gear M is rotating at 100 rpm, what is the rpm of gear S?",
+   "image": "questions/uceed2022/q16.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q17",
+   "number": 17,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The given 3D object is made by combining three shapes - pentagons, squares and triangles. What is the total number of squares?",
+   "image": "questions/uceed2022/q17.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q18",
+   "number": 18,
+   "section": "s1",
+   "type": "NAT",
+   "text": "The perimeter of the equilateral triangle and the regular hexagon shown in the figure are equal. The circumference of the red circle inscribed in the triangle is 10 cm. What is the circumference of the blue circle inscribed in the hexagon?",
+   "image": "questions/uceed2022/q18.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q19",
+   "number": 19,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown on the left is a pattern printed by repeated use of a single printing block. Which of the printing blocks shown on the right can be used to print the pattern?",
+   "image": "questions/uceed2022/q19.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q20",
+   "number": 20,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown on the left is a socket with four holes in it. Which of the plugs will fit perfectly in this socket?",
+   "image": "questions/uceed2022/q20.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q21",
+   "number": 21,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options show parts of the graph representing the equation 𝑥𝑦= 25 ?",
+   "image": "questions/uceed2022/q21.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q22",
+   "number": 22,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the given figures can be drawn without lifting the pen? The lines can cross each other but cannot overlap on top of one another.",
+   "image": "questions/uceed2022/q22.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q23",
+   "number": 23,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below are 2 views of the same solid. Through which of the cutouts shown in the options, will the solid pass?",
+   "image": "questions/uceed2022/q23.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q24",
+   "number": 24,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below are different forms for a step-stool. Which of the forms will remain stable when a person is standing on the top step?",
+   "image": "questions/uceed2022/q24.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q25",
+   "number": 25,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Tile X was used to create a pattern which is seamless (without gaps), when arranged as shown in Y. Which of the tiles from the options will create a seamless pattern?",
+   "image": "questions/uceed2022/q25.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q26",
+   "number": 26,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A painted solid is shown from two different directions. Which of the options can be the same solid seen from another direction?",
+   "image": "questions/uceed2022/q26.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q27",
+   "number": 27,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options will form a knot when both the ends are pulled outward?",
+   "image": "questions/uceed2022/q27.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q28",
+   "number": 28,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Figure P can be created by tiling 4 identical pieces. The pieces should not overlap while tiling. Which of the pieces shown in the options can be used to create figure P, assuming that you can rotate and flip them?",
+   "image": "questions/uceed2022/q28.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q29",
+   "number": 29,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown below is an isometric view of a cuboidal glass container of size 2 X 2 X 3 units. It contains a solid wooden block and some water. When tilted, which of the options will be the side view(s) of the glass container?",
+   "image": "questions/uceed2022/q29.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q30",
+   "number": 30,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Four solid pieces P, Q, R and S are arranged to form a cube. Which of the cubes shown in the options is/are NOT possible?",
+   "image": "questions/uceed2022/q30.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q31",
+   "number": 31,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A contractor has a set of ceramic tiles of which one tile is shown on the left. Which of the options show(s) the pattern(s) created using this tile?",
+   "image": "questions/uceed2022/q31.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q32",
+   "number": 32,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options can be made using all the four pieces shown in the top row? Flipping the pieces is allowed.",
+   "image": "questions/uceed2022/q32.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q33",
+   "number": 33,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "A puzzle board can be covered completely using puzzle pieces, six of which are shown below. Which of the pieces in the options can be used along with these six pieces to cover the board completely? Flipping and rotating of the pieces is allowed. Overlapping of the pieces is NOT allowed.",
+   "image": "questions/uceed2022/q33.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q34",
+   "number": 34,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the chairs will rock TO AND FRO?",
+   "image": "questions/uceed2022/q34.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q35",
+   "number": 35,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Which of the options is/are simple rotation(s) of the image P?",
+   "image": "questions/uceed2022/q35.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q36",
+   "number": 36,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "Shown on the left is the development of a cube. Which of the options can be created when the shown development is folded?",
+   "image": "questions/uceed2022/q36.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q37",
+   "number": 37,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Three paper clips are attached to a paper as shown on the left. Which of the options shows the back side of the paper?",
+   "image": "questions/uceed2022/q37.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q38",
+   "number": 38,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2022/q38.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q39",
+   "number": 39,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An animation of revolving circles is shown on the left. If it is flipped horizontally and then flipped vertically, what will be the resulting animation?",
+   "image": "questions/uceed2022/q39.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": "",
+   "note": "In the real exam this question showed an animated GIF. The printed paper only has a still picture, so it may not be answerable here."
+  },
+  {
+   "id": "q40",
+   "number": 40,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "You can set preferences in a mobile app by making a series of selections. You want to be notified of promotions and transactions, but do not want to receive newsletters. You want to allow access to your location and mic, but do not want to allow access to your contacts. What is the correct sequence of actions? A. Check, skip, check, check, skip, check B. Skip, Skip, check, skip, check, check C. Check, skip, skip, skip, check, check D. Skip, skip, check, check, check, check",
+   "image": "questions/uceed2022/q40.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q41",
+   "number": 41,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A story depicts Sabina encountering a spider. The continuing scene has to represent the spider’s point of view of Sabina. What is the most appropriate option?",
+   "image": "questions/uceed2022/q41.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q42",
+   "number": 42,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Which option is the correct mirror image of the figure given on the left?",
+   "image": "questions/uceed2022/q42.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q43",
+   "number": 43,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A solid sphere is kept on a planar surface. Parallel rays of light are falling on it as shown in the image. Which option correctly represents the shadow cast by the sphere on the planar surface?",
+   "image": "questions/uceed2022/q43.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q44",
+   "number": 44,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Four students were given a task to design a stencil for the word ’pedagogy’ for spray painting. Shown in the options are designs of each student that are to be cut into stencils for painting. Identify the design that will NOT work as a stencil to paint the given word?",
+   "image": "questions/uceed2022/q44.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q45",
+   "number": 45,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A group of friends are on a trek. The sunlight is directly above them. No other light source is present. Identify the most appropriate lighting for this scene.",
+   "image": "questions/uceed2022/q45.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q46",
+   "number": 46,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the odd one.",
+   "image": "questions/uceed2022/q46.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q47",
+   "number": 47,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are the 2 views of a cube. If face P is opposite to 1, Q is opposite to 2 and R is opposite to 3, which option can be folded to make the cube?",
+   "image": "questions/uceed2022/q47.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q48",
+   "number": 48,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2022/q48.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q49",
+   "number": 49,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The options show maps of some states of India. In only one of the options, the map has been scaled (either up or down). Which is that option?",
+   "image": "questions/uceed2022/q49.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q50",
+   "number": 50,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Gita placed some objects on a white plate. She took a photo with a camera. Without disturbing the arrangement of objects, she took two more photos while turning the plate. Soon after, Shefali placed same objects on a similar plate and under similar lighting conditions, took a photo. Which option shows Shefali’s photo?",
+   "image": "questions/uceed2022/q50.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q51",
+   "number": 51,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Two views of the same object are shown in the box. Which option depicts the same object?",
+   "image": "questions/uceed2022/q51.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q52",
+   "number": 52,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The image shown below is made up of triangles only, from which the central portion is missing. Identify the missing portion.",
+   "image": "questions/uceed2022/q52.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q53",
+   "number": 53,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The figure shown below is mirrored along the axes P, Q, R, S, T and U. What would be the resultant figure?",
+   "image": "questions/uceed2022/q53.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q54",
+   "number": 54,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2022/q54.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q55",
+   "number": 55,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "An A4 size paper is cut as shown below and folded across the dotted lines such that it has eight faces named from ‘P’ to ‘W’. It is further folded to make a small booklet for the purpose of a zine design. From the given options, select the correct sequence of pages. A. P, Q, R, S, T, U, V, W B. W, S, R. V, U, Q, P, T C. W, S, R, Q, P, T, U, V D. W, V, U, T, S, R, Q, P",
+   "image": "questions/uceed2022/q55.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q56",
+   "number": 56,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "The left image below shows Nandu’s study room. The image is sliced in 9 equal parts. From the given options, find the correct set of images.",
+   "image": "questions/uceed2022/q56.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q57",
+   "number": 57,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "",
+   "image": "questions/uceed2022/q57.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q58",
+   "number": 58,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Fill in the blank with the same font.",
+   "image": "questions/uceed2022/q58.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q59",
+   "number": 59,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A folding paper fan P is dipped in orange colour and then in red colour as shown. Which option is the closest representation of the resultant fan?",
+   "image": "questions/uceed2022/q59.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q60",
+   "number": 60,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A painting was created on the road as shown in the image. From the given options, identify which image was used to plan the painting (as seen from the top view).",
+   "image": "questions/uceed2022/q60.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q61",
+   "number": 61,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A game board was set with multiple decks of cards arranged in such a way that sum total of the cards on each side was equal (1+2+3+4=10). However, a new card was added on one side (blue card) and the cards were rearranged to maintain the rule, namely, that the sum total equals 10. How many cards can be added (starting from original position as shown on the left) before the game ends and no more cards can be added? Assume that every position must have at least one card and the sum total rule of 10 must be followed. A. 4 B. 6 C. 8 D. 10",
+   "image": "questions/uceed2022/q61.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q62",
+   "number": 62,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Fatima is shown kicking the football. Identify the most appropriate illustration of the scene observed from behind.",
+   "image": "questions/uceed2022/q62.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q63",
+   "number": 63,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Identify the correct silhouette of the coloured dragon.",
+   "image": "questions/uceed2022/q63.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q64",
+   "number": 64,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Shown below are trajectories of 4 flies over the juice glasses. Identify the fly that crossed over the maximum number of glasses.",
+   "image": "questions/uceed2022/q64.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q65",
+   "number": 65,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A list of 8 country names in Vietnamese (shown in red), and their English translations (shown in blue) are given below. The translation list is mixed up. Which of the following statements is TRUE? A. Ðan Mạch is Denmark, Thụy Ðiển is Sweden, Phần Lan is Poland B. Hà Lan is Netherlands, Áo is Austria, and Ba Lan is Poland C. Bỉ is Belgium, Hà Lan is Finland, and Na Uy is Norway D. Na Uy is Netherlands, Thụy Ðiển is Denmark, and Phần Lan is Finland",
+   "image": "questions/uceed2022/q65.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q66",
+   "number": 66,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "India and Australia are playing the finals of World Cup T20 cricket match. India won the toss and decided to bat. At the end of 5 overs, India scored 24 runs with one wicket down. From there on, in every 5 overs, India scored 50% more runs than the previous 5 overs and lost two wickets. From the options, identify the correct graph that shows India’s final score.",
+   "image": "questions/uceed2022/q66.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q67",
+   "number": 67,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "Figure P shows a profile of a bus with circular wheels on a flat road. The options below show profiles of 4 wheels and corresponding roads. If the ‘wheel’ always moves without slipping or sliding, which of the options will result in the bumpiest ride?",
+   "image": "questions/uceed2022/q67.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q68",
+   "number": 68,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "In the figure shown below, the drive wheel P engages with the driven wheel Q through a pin marked in red. Which of the options describes the movement of Q, when P moves in the clockwise direction? A. Continuously anti-clockwise B. Intermittently anti-clockwise C. To and fro D. Intermittently clockwise",
+   "image": "questions/uceed2022/q68.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "b1",
+   "number": 69,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "Sketching (Mandatory question) (30 minutes – 60 marks) Read and visualize the following: • A rat is spotted inside a school canteen. • A school boy is afraid and standing on a stool/chair. • A brave school girl is chasing the rat out of the canteen. • A tiffin box is falling on the floor. • Two school bags and two water bottles are kept on a table. • A few plates are broken and lying on the floor. • The canteen owner is watching this in shock, standing on top of the counter table. Sketch this scene from the canteen owner’s point of view. Note: • Make a pencil sketch only • Do not use colours Evaluation Criteria: • Perspective • Proportion • Composition • Observation • Imagination • Quality of sketch • Attention to detail",
+   "image": "questions/uceed2022/partb1.webp",
+   "options": [],
+   "marks": 60,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  }
+ ],
+ "part_b": {
+  "marks": 60,
+  "duration_min": 30
+ }
+}

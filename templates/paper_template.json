@@ -1,0 +1,94 @@
+{
+ "exam": "UCEED",
+ "year": 2027,
+ "title": "UCEED 2027 (Part A)",
+ "duration_min": 120,
+ "total_marks": 11,
+ "scheme_source": "Which official document the marks below were copied from",
+ "sections": [
+  {
+   "id": "s1",
+   "name": "Section 1: Numerical Answer Type (NAT)",
+   "type": "NAT"
+  },
+  {
+   "id": "s2",
+   "name": "Section 2: Multiple Select Questions (MSQ)",
+   "type": "MSQ"
+  },
+  {
+   "id": "s3",
+   "name": "Section 3: Multiple Choice Questions (MCQ)",
+   "type": "MCQ"
+  },
+  {
+   "id": "s4",
+   "name": "Part B: Drawing (not auto-scored)",
+   "type": "SUBJECTIVE"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "section": "s1",
+   "type": "NAT",
+   "text": "Question text. Shown when there is no image, and read out by screen readers.",
+   "image": "questions/uceed2027/q01.webp",
+   "options": [],
+   "marks": 4,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "section": "s2",
+   "type": "MSQ",
+   "text": "",
+   "image": "questions/uceed2027/q02.webp",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "marks": 4,
+   "negative": 1,
+   "partial": true,
+   "explanation": ""
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "section": "s3",
+   "type": "MCQ",
+   "text": "A question without an image can spell out its options.",
+   "image": "",
+   "options": [
+    "First option",
+    "Second option",
+    "Third option",
+    "Fourth option"
+   ],
+   "marks": 3,
+   "negative": 0.71,
+   "partial": false,
+   "explanation": "Optional. Shown in the review after submitting."
+  },
+  {
+   "id": "b1",
+   "number": 4,
+   "section": "s4",
+   "type": "SUBJECTIVE",
+   "text": "Drawing task",
+   "image": "questions/uceed2027/partb1.webp",
+   "options": [],
+   "marks": 50,
+   "negative": 0,
+   "partial": false,
+   "explanation": ""
+  }
+ ]
+}
